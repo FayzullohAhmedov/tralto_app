@@ -1,9 +1,12 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_map/flutter_map.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:latlong2/latlong.dart';
 import 'package:travel_app/models/app_theme.dart';
 import 'package:travel_app/pages/home/confirmation_page.dart';
 import 'package:travel_app/pages/home/payment_page.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../components/calendar_widget.dart';
 
 class TravelDetailsPage extends StatelessWidget {
@@ -569,7 +572,60 @@ class TravelDetailsPage extends StatelessWidget {
                             color: AppTheme.titleText(context),
                           ),
                         ),
-                        SizedBox(height: 250),
+                        SizedBox(height: 20),
+                        SizedBox(
+                          width: double.infinity,
+                          height: 190,
+                          child: ClipRRect(
+                            borderRadius: .circular(16),
+                            child: Stack(
+                              children: [
+                                FlutterMap(
+                                  options: MapOptions(
+                                    initialCenter: LatLng(1.3521, 103.8198),
+                                    initialZoom: 14,
+                                  ),
+                                  children: [
+                                    TileLayer(
+                                      urlTemplate:
+                                          "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                                      userAgentPackageName: "com.example.app",
+                                    ),
+                                    MarkerLayer(
+                                      markers: [
+                                        Marker(
+                                          point: LatLng(1.3521, 103.8198),
+                                          child: Icon(
+                                            Icons.location_on,
+                                            color: Colors.red,
+                                            size: 36,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ],
+                                ),
+                                Positioned.fill(
+                                  child: GestureDetector(
+                                    onTap: () async {
+                                      final uri = Uri.parse(
+                                        "https://www.google.com/maps/search/?api=1&query=1.3521,103.8198",
+                                      );
+                                      if (await canLaunchUrl(uri)) {
+                                        await launchUrl(
+                                          uri,
+                                          mode: LaunchMode.externalApplication,
+                                        );
+                                      }
+                                    },
+                                    child: Container(color: Colors.transparent),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
+                        SizedBox(height: 20),
                         SizedBox(
                           width: double.infinity,
                           height: 56,
@@ -801,13 +857,9 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                             ),
                           ],
                         ),
-
-                        const SizedBox(height: 15),
-
+                        SizedBox(height: 15),
                         Divider(),
-
-                        const SizedBox(height: 15),
-
+                        SizedBox(height: 15),
                         Row(
                           children: [
                             Container(
@@ -818,10 +870,8 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                                 shape: BoxShape.circle,
                               ),
                             ),
-
-                            const SizedBox(width: 15),
-
-                            const Expanded(
+                            SizedBox(width: 15),
+                            Expanded(
                               child: Text(
                                 "American Airlines",
                                 style: TextStyle(
@@ -830,8 +880,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                                 ),
                               ),
                             ),
-
-                            const Text(
+                            Text(
                               "\$160",
                               style: TextStyle(
                                 fontSize: 26,

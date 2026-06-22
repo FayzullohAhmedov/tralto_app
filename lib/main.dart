@@ -38,7 +38,7 @@ class MyApp extends StatelessWidget {
       darkTheme: .dark(),
       themeMode: .system,
       debugShowCheckedModeBanner: false,
-      home: PlacesDetailsPage(),
+      home: TravelDetailsPage(),
     );
   }
 }

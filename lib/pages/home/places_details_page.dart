@@ -1,7 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_map/flutter_map.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:google_maps_flutter/google_maps_flutter.dart';
+import 'package:latlong2/latlong.dart';
 import 'package:travel_app/models/app_theme.dart';
 import 'package:travel_app/pages/home/confirmation_page.dart';
 import 'package:travel_app/pages/home/payment_page.dart';
@@ -297,51 +298,60 @@ class PlacesDetailsPage extends StatelessWidget {
                             color: AppTheme.titleText(context),
                           ),
                         ),
+                        SizedBox(height: 25),
                         SizedBox(
-                          height: 25,
-                        ),
-                        SizedBox(
-                          width: 327,
+                          width: double.infinity,
                           height: 190,
                           child: ClipRRect(
                             borderRadius: .circular(16),
                             child: Stack(
                               children: [
-                                GoogleMap(
-                                  initialCameraPosition: CameraPosition(
-                                    target: LatLng(45.4408, 12.3155),
-                                    zoom: 14,
+                                FlutterMap(
+                                  options: MapOptions(
+                                    initialCenter: LatLng(45.4408, 12.3155),
+                                    initialZoom: 14,
                                   ),
-                                  markers: {
-                                    Marker(
-                                      markerId: MarkerId("location"),
-                                      position: LatLng(45.4408, 12.3155),
+                                  children: [
+                                    TileLayer(
+                                      urlTemplate:
+                                          "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                                      userAgentPackageName: "com.example.app",
                                     ),
-                                  },
-                                  zoomControlsEnabled: false,
-                                  myLocationButtonEnabled: false,
-                                  onMapCreated: (controller) {},
+                                    MarkerLayer(
+                                      markers: [
+                                        Marker(
+                                          point: LatLng(45.4408, 12.3155),
+                                          child: Icon(
+                                            Icons.location_on,
+                                            color: Colors.red,
+                                            size: 36,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
+                                  ],
                                 ),
                                 Positioned.fill(
                                   child: GestureDetector(
                                     onTap: () async {
                                       final uri = Uri.parse(
-                                        "https://www.google.com/maps/search/?api=1&query=45.4408, 12.3155",
+                                        "https://www.google.com/maps/search/?api=1&query=45.4408,12.3155",
                                       );
-                                      if(await canLaunchUrl(uri)){
-                                        await launchUrl(uri, mode: LaunchMode.externalApplication);
+                                      if (await canLaunchUrl(uri)) {
+                                        await launchUrl(
+                                          uri,
+                                          mode: LaunchMode.externalApplication,
+                                        );
                                       }
                                     },
-                                    child: Container(
-                                      color: Colors.transparent,
-                                    ),
+                                    child: Container(color: Colors.transparent),
                                   ),
                                 ),
                               ],
                             ),
                           ),
                         ),
-                        SizedBox(height: 10,),
+                        SizedBox(height: 20),
                         SizedBox(
                           width: double.infinity,
                           height: 56,
