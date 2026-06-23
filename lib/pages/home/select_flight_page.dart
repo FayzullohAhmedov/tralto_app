@@ -33,7 +33,7 @@ class FlightModel {
 class SelectFlightPage extends StatelessWidget {
   const SelectFlightPage({super.key});
 
-  static const List<FlightModel> flights = [
+  static List<FlightModel> flights = [
     FlightModel(
       from: 'NYC',
       fromCity: 'New York',
@@ -118,7 +118,7 @@ class FlightCard extends StatelessWidget {
           BoxShadow(
             color: Colors.black.withOpacity(0.06),
             blurRadius: 10,
-            offset: const Offset(0, 4),
+            offset: Offset(0, 4),
           ),
         ],
       ),
@@ -178,7 +178,7 @@ class FlightCard extends StatelessWidget {
                               (i) => Container(
                                 width: 4,
                                 height: 1,
-                                margin: const EdgeInsets.symmetric(
+                                margin: EdgeInsets.symmetric(
                                   horizontal: 1,
                                 ),
                                 color: AppTheme.titleText(context),
@@ -199,7 +199,7 @@ class FlightCard extends StatelessWidget {
                               (i) => Container(
                                 width: 4,
                                 height: 1,
-                                margin: const EdgeInsets.symmetric(
+                                margin: EdgeInsets.symmetric(
                                   horizontal: 1,
                                 ),
                                 color: AppTheme.titleText(context),
@@ -212,14 +212,14 @@ class FlightCard extends StatelessWidget {
                     Container(
                       width: 10,
                       height: 10,
-                      decoration: const BoxDecoration(
+                      decoration: BoxDecoration(
                         color: Color(0xFF5B5FC7),
                         shape: BoxShape.circle,
                       ),
                     ),
                   ],
                 ),
-                const SizedBox(height: 6),
+                SizedBox(height: 6),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -239,7 +239,7 @@ class FlightCard extends StatelessWidget {
                     ),
                   ],
                 ),
-                const SizedBox(height: 12),
+                SizedBox(height: 12),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
@@ -292,7 +292,7 @@ class FlightCard extends StatelessWidget {
           Divider(height: 1, color: AppTheme.titleText(context)),
 
           Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+            padding:  EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             child: Row(
               children: [
                 Container(
@@ -309,7 +309,7 @@ class FlightCard extends StatelessWidget {
                     color: Colors.grey,
                   ),
                 ),
-                const SizedBox(width: 10),
+                SizedBox(width: 10),
                 Expanded(
                   child: Text(
                     flight.airline,

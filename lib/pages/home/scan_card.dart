@@ -33,7 +33,7 @@ class _ScanCardState extends State<ScanCard> {
                 height: 230,
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(30),
-                  gradient: const LinearGradient(
+                  gradient: LinearGradient(
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
                     colors: [Color(0xFF3CC8F0), Color(0xFF7EE8C8)],
@@ -53,9 +53,7 @@ class _ScanCardState extends State<ScanCard> {
                         ),
                       ),
                     ),
-
                     Spacer(),
-
                     Padding(
                       padding: EdgeInsets.symmetric(horizontal: 25),
                       child: Text(
@@ -67,9 +65,7 @@ class _ScanCardState extends State<ScanCard> {
                         ),
                       ),
                     ),
-
                     SizedBox(height: 30),
-
                     Container(
                       height: 70,
                       padding: EdgeInsets.symmetric(horizontal: 25),

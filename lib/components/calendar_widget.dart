@@ -14,22 +14,19 @@ class _CalendarWidgetState extends State<CalendarWidget> {
   DateTime? _rangeEnd;
   DateTime _focusedDay = DateTime(2023, 6, 1);
 
-  final List<DateTime> _unavailableDays = [
-    DateTime(2023, 6, 21),
-  ];
+  final List<DateTime> _unavailableDays = [DateTime(2023, 6, 21)];
 
   bool _isUnavailable(DateTime day) {
-    return _unavailableDays.any((d) =>
-    d.year == day.year &&
-        d.month == day.month &&
-        d.day == day.day);
+    return _unavailableDays.any(
+      (d) => d.year == day.year && d.month == day.month && d.day == day.day,
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.all(16),
-      padding: const EdgeInsets.all(12),
+      margin: EdgeInsets.all(16),
+      padding: EdgeInsets.all(12),
       decoration: BoxDecoration(
         color: AppTheme.container(context),
         borderRadius: BorderRadius.circular(16),
@@ -37,8 +34,8 @@ class _CalendarWidgetState extends State<CalendarWidget> {
           BoxShadow(
             color: Colors.black.withOpacity(0.06),
             blurRadius: 12,
-            offset: const Offset(0, 4),
-          )
+            offset: Offset(0, 4),
+          ),
         ],
       ),
       child: TableCalendar(
@@ -68,13 +65,14 @@ class _CalendarWidgetState extends State<CalendarWidget> {
               return Positioned(
                 bottom: 4,
                 child: Container(
-                  padding: const EdgeInsets.symmetric(
-                      horizontal: 6, vertical: 2),
+                  padding: EdgeInsets.symmetric(
+                    horizontal: 6,
+                    vertical: 2,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.red.shade50,
                     borderRadius: BorderRadius.circular(8),
-                    border: Border.all(
-                        color: Colors.red.shade200, width: 0.5),
+                    border: Border.all(color: Colors.red.shade200, width: 0.5),
                   ),
                 ),
               );
@@ -84,11 +82,11 @@ class _CalendarWidgetState extends State<CalendarWidget> {
         ),
 
         calendarStyle: CalendarStyle(
-          rangeStartDecoration:  BoxDecoration(
+          rangeStartDecoration: BoxDecoration(
             color: Color(0xFF2196F3),
             shape: BoxShape.circle,
           ),
-          rangeEndDecoration:  BoxDecoration(
+          rangeEndDecoration: BoxDecoration(
             color: Color(0xFF2196F3),
             shape: BoxShape.circle,
           ),
@@ -96,11 +94,9 @@ class _CalendarWidgetState extends State<CalendarWidget> {
             color: Colors.blue.shade50,
             shape: BoxShape.rectangle,
           ),
-          withinRangeTextStyle:  TextStyle(
-            color: Color(0xFF2196F3),
-          ),
+          withinRangeTextStyle: TextStyle(color: Color(0xFF2196F3)),
           rangeHighlightColor: Colors.blue.shade50,
-          todayDecoration:  BoxDecoration(
+          todayDecoration: BoxDecoration(
             color: Color(0xFF2196F3),
             shape: BoxShape.circle,
           ),
@@ -112,10 +108,7 @@ class _CalendarWidgetState extends State<CalendarWidget> {
           titleCentered: false,
           leftChevronIcon: Icon(Icons.chevron_left, size: 20),
           rightChevronIcon: Icon(Icons.chevron_right, size: 20),
-          titleTextStyle: TextStyle(
-            fontSize: 16,
-            fontWeight: FontWeight.w600,
-          ),
+          titleTextStyle: TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
         ),
 
         daysOfWeekStyle: DaysOfWeekStyle(

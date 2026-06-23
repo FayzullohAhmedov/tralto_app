@@ -171,18 +171,13 @@ class TravelDetailsPage extends StatelessWidget {
                               ),
                             ),
                             SizedBox(width: 15),
-
                             Icon(Icons.star, color: Colors.orange),
-
                             SizedBox(width: 5),
-
                             Text(
                               "4.8",
                               style: TextStyle(fontWeight: FontWeight.bold),
                             ),
-
                             Spacer(),
-
                             GestureDetector(
                               onTap: () {
                                 showModalBottomSheet(
@@ -222,7 +217,7 @@ class TravelDetailsPage extends StatelessWidget {
                                                           12,
                                                         ),
                                                   ),
-                                                  child: const Icon(
+                                                  child: Icon(
                                                     Icons.close,
                                                   ),
                                                 ),
@@ -238,8 +233,7 @@ class TravelDetailsPage extends StatelessWidget {
                                                   ),
                                                 ),
                                               ),
-
-                                              const Spacer(),
+                                              Spacer(),
                                             ],
                                           ),
                                           CalendarWidget(),
@@ -351,9 +345,7 @@ class TravelDetailsPage extends StatelessWidget {
                             ),
                           ],
                         ),
-
-                        const SizedBox(height: 35),
-
+                        SizedBox(height: 35),
                         Text(
                           "About Trip",
                           style: GoogleFonts.ubuntu(
@@ -362,9 +354,7 @@ class TravelDetailsPage extends StatelessWidget {
                             color: AppTheme.titleText(context),
                           ),
                         ),
-
-                        const SizedBox(height: 15),
-
+                        SizedBox(height: 15),
                         Text(
                           "The Lind Boracay resort has its own train station and can be reached "
                           "from ether lau spezia or levantonipo.From la spezia, take the local train trendo "
@@ -376,9 +366,7 @@ class TravelDetailsPage extends StatelessWidget {
                             color: Colors.grey,
                           ),
                         ),
-
-                        const SizedBox(height: 35),
-
+                        SizedBox(height: 35),
                         Text(
                           "What's Included?",
                           style: GoogleFonts.ubuntu(
@@ -502,9 +490,7 @@ class TravelDetailsPage extends StatelessWidget {
                                       fit: BoxFit.cover,
                                     ),
                                   ),
-
-                                  const SizedBox(height: 15),
-
+                                  SizedBox(height: 15),
                                   Row(
                                     children: [
                                       Expanded(
@@ -524,7 +510,6 @@ class TravelDetailsPage extends StatelessWidget {
                                         ),
                                       ),
                                       SizedBox(width: 10),
-
                                       Expanded(
                                         child: Container(
                                           clipBehavior: Clip.antiAlias,
@@ -720,7 +705,7 @@ class TravelDetailsPage extends StatelessWidget {
           ),
           child: Image.asset(image),
         ),
-        const SizedBox(height: 10),
+        SizedBox(height: 10),
         Text(title),
       ],
     );
@@ -770,24 +755,21 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
-
-                const Spacer(),
+                Spacer(),
               ],
             ),
-
-            const SizedBox(height: 30),
-
+            SizedBox(height: 30),
             Expanded(
               child: ListView.builder(
                 itemCount: 5,
                 itemBuilder: (context, index) {
                   return Container(
-                    margin: const EdgeInsets.only(bottom: 20),
-                    padding: const EdgeInsets.all(20),
+                    margin: EdgeInsets.only(bottom: 20),
+                    padding: EdgeInsets.all(20),
                     decoration: BoxDecoration(
                       color: AppTheme.container(context),
                       borderRadius: BorderRadius.circular(25),
-                      boxShadow: const [
+                      boxShadow: [
                         BoxShadow(color: Colors.black12, blurRadius: 10),
                       ],
                     ),
@@ -795,7 +777,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                       children: [
                         Row(
                           children: [
-                            const Text(
+                            Text(
                               "NYC",
                               style: TextStyle(
                                 color: Colors.orange,
@@ -803,14 +785,10 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
-
-                            const Spacer(),
-
-                            const Icon(Icons.flight, color: Colors.blue),
-
-                            const Spacer(),
-
-                            const Text(
+                            Spacer(),
+                            Icon(Icons.flight, color: Colors.blue),
+                            Spacer(),
+                            Text(
                               "SIN",
                               style: TextStyle(
                                 color: Colors.deepPurple,
@@ -820,10 +798,8 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                             ),
                           ],
                         ),
-
-                        const SizedBox(height: 10),
-
-                        const Row(
+                        SizedBox(height: 10),
+                        Row(
                           children: [
                             Text("New York"),
                             Spacer(),
@@ -835,10 +811,8 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                             Text("Singapore"),
                           ],
                         ),
-
-                        const SizedBox(height: 20),
-
-                        const Row(
+                        SizedBox(height: 20),
+                        Row(
                           children: [
                             Text(
                               "19:00",

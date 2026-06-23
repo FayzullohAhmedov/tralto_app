@@ -65,7 +65,7 @@ class _SignInPageState extends State<SignInPage> {
                 crossAxisAlignment: .start,
                 children: [
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 13),
+                    padding: EdgeInsets.symmetric(horizontal: 13),
                     child: Text(
                       "Email",
                       style: GoogleFonts.ubuntu(
@@ -82,7 +82,7 @@ class _SignInPageState extends State<SignInPage> {
                   ),
                   SizedBox(height: 10),
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 13),
+                    padding: EdgeInsets.symmetric(horizontal: 13),
                     child: Text(
                       "Password",
                       style: GoogleFonts.ubuntu(

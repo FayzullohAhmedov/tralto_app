@@ -446,7 +446,7 @@ class PlacesDetailsPage extends StatelessWidget {
           ),
           child: Image.asset(image),
         ),
-        const SizedBox(height: 10),
+        SizedBox(height: 10),
         Text(title),
       ],
     );
@@ -496,24 +496,21 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                     fontWeight: FontWeight.bold,
                   ),
                 ),
-
-                const Spacer(),
+                Spacer(),
               ],
             ),
-
-            const SizedBox(height: 30),
-
+            SizedBox(height: 30),
             Expanded(
               child: ListView.builder(
                 itemCount: 5,
                 itemBuilder: (context, index) {
                   return Container(
-                    margin: const EdgeInsets.only(bottom: 20),
-                    padding: const EdgeInsets.all(20),
+                    margin: EdgeInsets.only(bottom: 20),
+                    padding: EdgeInsets.all(20),
                     decoration: BoxDecoration(
                       color: AppTheme.container(context),
                       borderRadius: BorderRadius.circular(25),
-                      boxShadow: const [
+                      boxShadow: [
                         BoxShadow(color: Colors.black12, blurRadius: 10),
                       ],
                     ),
@@ -521,7 +518,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                       children: [
                         Row(
                           children: [
-                            const Text(
+                            Text(
                               "NYC",
                               style: TextStyle(
                                 color: Colors.orange,
@@ -529,14 +526,10 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
-
-                            const Spacer(),
-
-                            const Icon(Icons.flight, color: Colors.blue),
-
-                            const Spacer(),
-
-                            const Text(
+                            Spacer(),
+                            Icon(Icons.flight, color: Colors.blue),
+                            Spacer(),
+                            Text(
                               "SIN",
                               style: TextStyle(
                                 color: Colors.deepPurple,
@@ -546,10 +539,8 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                             ),
                           ],
                         ),
-
-                        const SizedBox(height: 10),
-
-                        const Row(
+                        SizedBox(height: 10),
+                        Row(
                           children: [
                             Text("New York"),
                             Spacer(),
@@ -561,10 +552,8 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                             Text("Singapore"),
                           ],
                         ),
-
-                        const SizedBox(height: 20),
-
-                        const Row(
+                        SizedBox(height: 20),
+                        Row(
                           children: [
                             Text(
                               "19:00",
@@ -583,13 +572,9 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                             ),
                           ],
                         ),
-
-                        const SizedBox(height: 15),
-
+                        SizedBox(height: 15),
                         Divider(),
-
-                        const SizedBox(height: 15),
-
+                        SizedBox(height: 15),
                         Row(
                           children: [
                             Container(
@@ -600,10 +585,8 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                                 shape: BoxShape.circle,
                               ),
                             ),
-
-                            const SizedBox(width: 15),
-
-                            const Expanded(
+                            SizedBox(width: 15),
+                            Expanded(
                               child: Text(
                                 "American Airlines",
                                 style: TextStyle(
@@ -612,8 +595,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                                 ),
                               ),
                             ),
-
-                            const Text(
+                            Text(
                               "\$160",
                               style: TextStyle(
                                 fontSize: 26,

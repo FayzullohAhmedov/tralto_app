@@ -194,9 +194,7 @@ class _HomePageState extends State<HomePage> {
               ),
             ),
           ),
-
           SliverPersistentHeader(pinned: true, delegate: MyDelegete()),
-
           SliverToBoxAdapter(
             child: SizedBox(
               height: 160,
@@ -342,7 +340,7 @@ class _HomePageState extends State<HomePage> {
             child: SizedBox(
               height: 210,
               child: PageView.builder(
-                physics: const PageScrollPhysics(),
+                physics: PageScrollPhysics(),
                 controller: _controller,
                 itemCount: popularItems.length,
                 onPageChanged: (index) {
@@ -415,7 +413,7 @@ class MyDelegete extends SliverPersistentHeaderDelegate {
   ) {
     return Container(
       color: AppTheme.scaffold(context),
-      padding: const EdgeInsets.symmetric(horizontal: 20),
+      padding: EdgeInsets.symmetric(horizontal: 20),
       alignment: Alignment.center,
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.center,
@@ -431,7 +429,7 @@ class MyDelegete extends SliverPersistentHeaderDelegate {
                 ),
                 focusedBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(20),
-                  borderSide: const BorderSide(color: Colors.orange),
+                  borderSide: BorderSide(color: Colors.orange),
                 ),
                 filled: true,
                 fillColor: AppTheme.container(context),
@@ -439,13 +437,13 @@ class MyDelegete extends SliverPersistentHeaderDelegate {
             ),
           ),
           Container(
-            margin: const EdgeInsets.only(left: 13),
+            margin: EdgeInsets.only(left: 13),
             width: 55,
             height: 55,
             decoration: BoxDecoration(
               color: Colors.orange,
               borderRadius: BorderRadius.circular(15),
-              boxShadow: const [
+              boxShadow: [
                 BoxShadow(
                   color: Colors.orange,
                   blurRadius: 5,
@@ -455,7 +453,7 @@ class MyDelegete extends SliverPersistentHeaderDelegate {
             ),
             child: IconButton(
               onPressed: () {},
-              icon: const Icon(Icons.tune, color: Colors.white),
+              icon: Icon(Icons.tune, color: Colors.white),
             ),
           ),
         ],

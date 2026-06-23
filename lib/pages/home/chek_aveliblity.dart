@@ -10,8 +10,6 @@ class CheckAveliblity extends StatefulWidget {
 class _CheckAveliblityState extends State<CheckAveliblity> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-
-    );
+    return Scaffold();
   }
 }

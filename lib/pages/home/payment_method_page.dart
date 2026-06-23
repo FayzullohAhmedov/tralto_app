@@ -47,7 +47,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
               height: 230,
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(30),
-                gradient: const LinearGradient(
+                gradient: LinearGradient(
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                   colors: [Color(0xFF3CC8F0), Color(0xFF7EE8C8)],
@@ -67,9 +67,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                       ),
                     ),
                   ),
-
                   Spacer(),
-
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 25),
                     child: Text(
@@ -81,9 +79,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                       ),
                     ),
                   ),
-
                   SizedBox(height: 30),
-
                   Container(
                     height: 70,
                     padding: EdgeInsets.symmetric(horizontal: 25),
@@ -392,16 +388,17 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                     ),
                   ),
                 ),
-                style: ElevatedButton.styleFrom(
-                  shape: StadiumBorder(),
-                  padding: EdgeInsets.zero,
-                  elevation: 6,
-                  shadowColor: Colors.blue.withOpacity(0.4),
-                ).copyWith(
-                  backgroundColor: MaterialStateProperty.all(
-                    Colors.transparent,
-                  ),
-                ),
+                style:
+                    ElevatedButton.styleFrom(
+                      shape: StadiumBorder(),
+                      padding: EdgeInsets.zero,
+                      elevation: 6,
+                      shadowColor: Colors.blue.withOpacity(0.4),
+                    ).copyWith(
+                      backgroundColor: MaterialStateProperty.all(
+                        Colors.transparent,
+                      ),
+                    ),
               ),
             ),
           ],

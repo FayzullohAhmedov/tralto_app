@@ -1,4 +1,3 @@
-
 class SecondCard {
   String image;
   String title;

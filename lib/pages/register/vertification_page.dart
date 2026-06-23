@@ -35,7 +35,7 @@ class _VertificationPageState extends State<VertificationPage> {
         centerTitle: true,
       ),
       body: Padding(
-        padding: const EdgeInsets.all(20),
+        padding: EdgeInsets.all(20),
         child: Column(
           crossAxisAlignment: .start,
           children: [
@@ -76,7 +76,6 @@ class _VertificationPageState extends State<VertificationPage> {
                 fieldFontSize: 24,
                 fieldFontWeight: FontWeight.bold,
               ),
-
               onVerify: (otp) async {
                 if (widget.type == "signup") {
                 } else if (widget.type == "reset") {

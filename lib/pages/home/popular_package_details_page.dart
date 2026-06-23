@@ -23,7 +23,6 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
               fit: BoxFit.cover,
             ),
           ),
-
           Positioned(
             top: 50,
             left: 20,
@@ -36,7 +35,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                   borderRadius: BorderRadius.circular(10),
                   color: Colors.white.withOpacity(0.9),
                 ),
-                child: const Icon(Icons.arrow_back, color: Colors.black),
+                child: Icon(Icons.arrow_back, color: Colors.black),
               ),
             ),
           ),
@@ -50,7 +49,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
               SliverToBoxAdapter(
                 child: Container(
                   padding: EdgeInsets.all(20),
-                  decoration: const BoxDecoration(
+                  decoration: BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.only(
                       topLeft: Radius.circular(30),
@@ -80,7 +79,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                                 borderRadius: BorderRadius.circular(10),
                                 color: Colors.white.withOpacity(0.9),
                               ),
-                              child: const Icon(
+                              child: Icon(
                                 Icons.bookmark_border,
                                 color: Colors.blue,
                               ),

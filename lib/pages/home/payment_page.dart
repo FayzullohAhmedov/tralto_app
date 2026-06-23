@@ -29,7 +29,7 @@ class _PaymentPageState extends State<PaymentPage> {
       },
       child: Container(
         height: 80,
-        padding: const EdgeInsets.symmetric(horizontal: 20),
+        padding: EdgeInsets.symmetric(horizontal: 20),
         decoration: BoxDecoration(
           color: AppTheme.container(context),
           borderRadius: BorderRadius.circular(40),
@@ -38,7 +38,7 @@ class _PaymentPageState extends State<PaymentPage> {
         child: Row(
           children: [
             Image.asset(image, width: 35, height: 35),
-            const SizedBox(width: 15),
+            SizedBox(width: 15),
             Text(
               title,
               style: GoogleFonts.ubuntu(
@@ -46,8 +46,7 @@ class _PaymentPageState extends State<PaymentPage> {
                 fontWeight: FontWeight.w500,
               ),
             ),
-            const Spacer(),
-
+            Spacer(),
             Container(
               width: 28,
               height: 28,
@@ -65,7 +64,7 @@ class _PaymentPageState extends State<PaymentPage> {
                       child: Container(
                         width: 16,
                         height: 16,
-                        decoration: const BoxDecoration(
+                        decoration: BoxDecoration(
                           color: Colors.blue,
                           shape: BoxShape.circle,
                         ),
@@ -419,9 +418,9 @@ class _PaymentPageState extends State<PaymentPage> {
                     child: ElevatedButton(
                       onPressed: () {},
                       style: ElevatedButton.styleFrom(
-                        backgroundColor: const Color(0xffFBC64D),
+                        backgroundColor: Color(0xffFBC64D),
                         elevation: 0,
-                        shape: const RoundedRectangleBorder(
+                        shape: RoundedRectangleBorder(
                           borderRadius: BorderRadius.all(.circular(35)),
                         ),
                       ),

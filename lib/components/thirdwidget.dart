@@ -12,8 +12,8 @@ class ThirdWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.fromLTRB(20, 0, 20, 10),
-      padding: const EdgeInsets.all(12),
+      margin: EdgeInsets.fromLTRB(20, 0, 20, 10),
+      padding: EdgeInsets.all(12),
       decoration: BoxDecoration(
         color: AppTheme.container(context),
         borderRadius: BorderRadius.circular(16),
@@ -33,7 +33,7 @@ class ThirdWidget extends StatelessWidget {
               ),
             ),
           ),
-          const SizedBox(width: 12),
+          SizedBox(width: 12),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -46,29 +46,28 @@ class ThirdWidget extends StatelessWidget {
                     color: AppTheme.titleText(context),
                   ),
                 ),
-                const SizedBox(height: 3),
+                SizedBox(height: 3),
                 Row(
                   children: [
-                    const Icon(
-                      Icons.location_on,
-                      color: Color(0xFFE53E3E),
-                      size: 11,
-                    ),
-                    const SizedBox(width: 2),
+                    Icon(Icons.location_on, color: Color(0xFFE53E3E), size: 11),
+                    SizedBox(width: 2),
                     Text(
                       package.location,
-                      style: const TextStyle(
+                      style: GoogleFonts.ubuntu(
                         fontSize: 11,
                         color: Color(0xFF6B7280),
                       ),
                     ),
-                    const Text(
+                    Text(
                       ' • ',
-                      style: TextStyle(fontSize: 11, color: Color(0xFF9CA3AF)),
+                      style: GoogleFonts.ubuntu(
+                        fontSize: 11,
+                        color: Color(0xFF9CA3AF),
+                      ),
                     ),
                     Text(
                       package.price,
-                      style: const TextStyle(
+                      style: GoogleFonts.ubuntu(
                         fontSize: 12,
                         fontWeight: FontWeight.w700,
                         color: Color(0xFF6366F1),
@@ -76,14 +75,14 @@ class ThirdWidget extends StatelessWidget {
                     ),
                   ],
                 ),
-                const SizedBox(height: 4),
+                SizedBox(height: 4),
                 Row(
                   children: [
-                    const Icon(Icons.star, color: Color(0xFFFBBF24), size: 12),
-                    const SizedBox(width: 3),
+                    Icon(Icons.star, color: Color(0xFFFBBF24), size: 12),
+                    SizedBox(width: 3),
                     Text(
                       '${package.rating} (${package.reviews})',
-                      style: const TextStyle(
+                      style: GoogleFonts.ubuntu(
                         fontSize: 11,
                         color: Color(0xFF6B7280),
                       ),

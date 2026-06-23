@@ -88,7 +88,7 @@ class _SignUpPageState extends State<SignUpPage> {
                   crossAxisAlignment: .start,
                   children: [
                     Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 13),
+                      padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
                         "Full Name",
                         style: GoogleFonts.ubuntu(
@@ -106,7 +106,7 @@ class _SignUpPageState extends State<SignUpPage> {
                     ),
                     SizedBox(height: 10),
                     Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 13),
+                      padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
                         "Email",
                         style: GoogleFonts.ubuntu(
@@ -124,7 +124,7 @@ class _SignUpPageState extends State<SignUpPage> {
                     ),
                     SizedBox(height: 10),
                     Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 13),
+                      padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
                         "Password",
                         style: GoogleFonts.ubuntu(
@@ -254,7 +254,6 @@ class _SignUpPageState extends State<SignUpPage> {
                         ),
                       ],
                     ),
-
                     SizedBox(height: 40),
                     Center(
                       child: RichText(

@@ -268,13 +268,16 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       ),
                     ],
                   ),
-                  SizedBox(height: 25,),
+                  SizedBox(height: 25),
                   Row(
                     mainAxisAlignment: .spaceBetween,
                     children: [
                       Text(
                         "Person:",
-                        style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
+                        style: GoogleFonts.ubuntu(
+                          fontSize: 17,
+                          color: Colors.grey,
+                        ),
                       ),
                       Row(
                         children: [
@@ -330,7 +333,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       ),
                     ],
                   ),
-                  SizedBox(height: 20,),
+                  SizedBox(height: 20),
                   Text(
                     "$count Persons",
                     style: GoogleFonts.ubuntu(
@@ -346,11 +349,14 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       SizedBox(width: 15),
                       Text(
                         "Every person you add it will be \$520",
-                        style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
+                        style: GoogleFonts.ubuntu(
+                          fontSize: 17,
+                          color: Colors.grey,
+                        ),
                       ),
                     ],
                   ),
-                  SizedBox(height: 250,),
+                  SizedBox(height: 250),
                   SizedBox(
                     width: double.infinity,
                     height: 56,
@@ -358,7 +364,9 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       onPressed: () {
                         Navigator.push(
                           context,
-                          MaterialPageRoute(builder: (context) => SelectFlightPage()),
+                          MaterialPageRoute(
+                            builder: (context) => SelectFlightPage(),
+                          ),
                         );
                       },
                       child: Ink(
@@ -382,23 +390,23 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                         ),
                       ),
                       style:
-                      ElevatedButton.styleFrom(
-                        shape: StadiumBorder(),
-                        padding: EdgeInsets.zero,
-                        elevation: 6,
-                        shadowColor: Colors.blue.withOpacity(0.4),
-                      ).copyWith(
-                        backgroundColor: MaterialStateProperty.all(
-                          Colors.transparent,
-                        ),
-                      ),
+                          ElevatedButton.styleFrom(
+                            shape: StadiumBorder(),
+                            padding: EdgeInsets.zero,
+                            elevation: 6,
+                            shadowColor: Colors.blue.withOpacity(0.4),
+                          ).copyWith(
+                            backgroundColor: MaterialStateProperty.all(
+                              Colors.transparent,
+                            ),
+                          ),
                     ),
                   ),
                 ],
               ),
             ),
-            Center(child: Text("One Way"),),
-            Center(child: Text("Multicity"),),
+            Center(child: Text("One Way")),
+            Center(child: Text("Multicity")),
           ],
         ),
       ),

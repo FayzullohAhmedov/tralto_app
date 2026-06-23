@@ -9,17 +9,16 @@ class MainPage extends StatefulWidget {
 }
 
 class _MainPageState extends State<MainPage> {
-
   int currentIndex = 0;
 
   List<Widget> pages = [
     HomePage(),
-    Container(color: Colors.yellow,),
-    Container(color: Colors.red,),
-    Container(color: Colors.orange,),
+    Container(color: Colors.yellow),
+    Container(color: Colors.red),
+    Container(color: Colors.orange),
   ];
 
-  void onTap(int index){
+  void onTap(int index) {
     setState(() {
       currentIndex = index;
     });
@@ -30,16 +29,23 @@ class _MainPageState extends State<MainPage> {
     return Scaffold(
       body: pages[currentIndex],
       bottomNavigationBar: BottomNavigationBar(
-          currentIndex: currentIndex,
-          onTap: onTap,
-          type: BottomNavigationBarType.fixed,
-          selectedItemColor: Colors.blue,
-          items: [
-            BottomNavigationBarItem(icon: Icon(Icons.home_filled),label: "Home"),
-            BottomNavigationBarItem(icon: Icon(Icons.map_outlined),label: "My Trip"),
-            BottomNavigationBarItem(icon: Icon(Icons.bookmark),label: "Saved"),
-            BottomNavigationBarItem(icon: Icon(Icons.settings),label: "Settings"),
-          ]),
+        currentIndex: currentIndex,
+        onTap: onTap,
+        type: BottomNavigationBarType.fixed,
+        selectedItemColor: Colors.blue,
+        items: [
+          BottomNavigationBarItem(icon: Icon(Icons.home_filled), label: "Home"),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.map_outlined),
+            label: "My Trip",
+          ),
+          BottomNavigationBarItem(icon: Icon(Icons.bookmark), label: "Saved"),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.settings),
+            label: "Settings",
+          ),
+        ],
+      ),
     );
   }
 }

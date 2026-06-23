@@ -1,7 +1,5 @@
-
 import 'package:flutter/cupertino.dart';
 import 'package:travel_app/models/app_theme.dart';
-
 
 class FirstCard {
   String name;

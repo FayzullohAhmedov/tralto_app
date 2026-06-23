@@ -29,7 +29,7 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
           BoxShadow(
             color: Colors.black.withOpacity(0.08),
             blurRadius: 16,
-            offset: const Offset(0, 4),
+            offset: Offset(0, 4),
           ),
         ],
       ),
@@ -39,7 +39,7 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
           Expanded(
             flex: 5,
             child: Padding(
-              padding: const EdgeInsets.only(top: 5, right: 5, left: 5),
+              padding: EdgeInsets.only(top: 5, right: 5, left: 5),
               child: Stack(
                 children: [
                   Container(
@@ -48,14 +48,14 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
                         image: AssetImage(widget.card.image),
                         fit: BoxFit.cover,
                       ),
-                      borderRadius: const BorderRadius.all(Radius.circular(20)),
+                      borderRadius: BorderRadius.all(Radius.circular(20)),
                     ),
                   ),
                   Positioned(
                     top: 10,
                     left: 10,
                     child: Container(
-                      padding: const EdgeInsets.symmetric(
+                      padding: EdgeInsets.symmetric(
                         horizontal: 8,
                         vertical: 5,
                       ),
@@ -72,7 +72,7 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
-                          const Icon(
+                          Icon(
                             Icons.star_rounded,
                             color: Color(0xFFFFA726),
                             size: 16,
@@ -122,7 +122,7 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
           Expanded(
             flex: 2,
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(12, 20, 12, 8),
+              padding: EdgeInsets.fromLTRB(12, 20, 12, 8),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -135,21 +135,21 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
                       color: AppTheme.titleText(context),
                     ),
                   ),
-                  const SizedBox(height: 4),
+                  SizedBox(height: 4),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Row(
                         children: [
-                          const Icon(
+                          Icon(
                             Icons.location_on_rounded,
                             color: Color(0xFFFF5252),
                             size: 14,
                           ),
-                          const SizedBox(width: 3),
+                          SizedBox(width: 3),
                           Text(
                             widget.card.location,
-                            style: TextStyle(
+                            style: GoogleFonts.ubuntu(
                               fontSize: 11,
                               color: Colors.grey.shade600,
                             ),
@@ -158,7 +158,7 @@ class _FirstCardWidgetState extends State<FirstCardWidget> {
                       ),
                       Text(
                         widget.card.price,
-                        style: const TextStyle(
+                        style: GoogleFonts.ubuntu(
                           fontSize: 13,
                           fontWeight: FontWeight.w700,
                           color: Color(0xFF2EB0E4),

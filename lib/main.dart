@@ -22,14 +22,13 @@ import 'package:travel_app/pages/register/sign_up_page.dart';
 import 'package:travel_app/pages/register/vertification_page.dart';
 import 'package:travel_app/pages/splash/main_page.dart';
 
-void main()async{
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(MyApp());
 }
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
-
 
   @override
   Widget build(BuildContext context) {
@@ -38,7 +37,7 @@ class MyApp extends StatelessWidget {
       darkTheme: .dark(),
       themeMode: .system,
       debugShowCheckedModeBanner: false,
-      home: TravelDetailsPage(),
+      home: PlacesDetailsPage(),
     );
   }
 }

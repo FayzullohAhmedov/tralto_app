@@ -55,7 +55,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
         centerTitle: true,
       ),
       body: Padding(
-        padding: const EdgeInsets.all(20.0),
+        padding: EdgeInsets.all(20.0),
         child: Column(
           crossAxisAlignment: .start,
           children: [
@@ -113,7 +113,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
                   ),
                   SizedBox(height: 15),
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 13),
+                    padding: EdgeInsets.symmetric(horizontal: 13),
                     child: Text(
                       "Confirm Password",
                       style: GoogleFonts.ubuntu(

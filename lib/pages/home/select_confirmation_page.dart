@@ -279,16 +279,16 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
                   ),
                 ),
                 style:
-                ElevatedButton.styleFrom(
-                  shape: StadiumBorder(),
-                  padding: EdgeInsets.zero,
-                  elevation: 6,
-                  shadowColor: Colors.blue.withOpacity(0.4),
-                ).copyWith(
-                  backgroundColor: MaterialStateProperty.all(
-                    Colors.transparent,
-                  ),
-                ),
+                    ElevatedButton.styleFrom(
+                      shape: StadiumBorder(),
+                      padding: EdgeInsets.zero,
+                      elevation: 6,
+                      shadowColor: Colors.blue.withOpacity(0.4),
+                    ).copyWith(
+                      backgroundColor: MaterialStateProperty.all(
+                        Colors.transparent,
+                      ),
+                    ),
               ),
             ),
           ],

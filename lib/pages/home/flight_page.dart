@@ -118,7 +118,7 @@ class _FlightPageState extends State<FlightPage> {
       final offset = idx * 72.0;
       _dateScrollCtrl.animateTo(
         offset.clamp(0, _dateScrollCtrl.position.maxScrollExtent),
-        duration: const Duration(milliseconds: 300),
+        duration: Duration(milliseconds: 300),
         curve: Curves.easeOut,
       );
     });
@@ -213,7 +213,7 @@ class _DateStrip extends StatelessWidget {
             return GestureDetector(
               onTap: () => onSelect(day),
               child: AnimatedContainer(
-                duration: const Duration(milliseconds: 200),
+                duration: Duration(milliseconds: 200),
                 width: 56,
                 decoration: BoxDecoration(
                   color: isSelected ? _green : AppTheme.container(context),
@@ -265,7 +265,7 @@ class _FlightsPanel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      decoration: const BoxDecoration(
+      decoration: BoxDecoration(
         color: _blue,
         borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
       ),
@@ -393,8 +393,8 @@ class _FlightCard extends StatelessWidget {
                                 fontSize: 15,
                               ),
                             ),
-                            const SizedBox(width: 4),
-                            const _DotIndicator(color: _orange),
+                            SizedBox(width: 4),
+                            _DotIndicator(color: _orange),
                           ],
                         ),
                         Text(
@@ -482,7 +482,7 @@ class _FlightCard extends StatelessWidget {
           ),
           _TicketDivider(),
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
+            padding: EdgeInsets.fromLTRB(20, 12, 20, 16),
             child: Row(
               children: [
                 Container(
@@ -581,9 +581,9 @@ class _TimeBlock extends StatelessWidget {
       children: [
         Text(
           time,
-          style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 18),
+          style: GoogleFonts.ubuntu(fontWeight: FontWeight.w800, fontSize: 18),
         ),
-        Text(date, style: const TextStyle(color: Colors.grey, fontSize: 11)),
+        Text(date, style: GoogleFonts.ubuntu(color: Colors.grey, fontSize: 11)),
       ],
     );
   }
@@ -599,21 +599,18 @@ class _TicketDivider extends StatelessWidget {
       child: Row(
         children: [
           Transform.translate(
-            offset: const Offset(-12, 0),
+            offset: Offset(-12, 0),
             child: Container(
               width: 24,
               height: 24,
-              decoration: const BoxDecoration(
-                color: _blue,
-                shape: BoxShape.circle,
-              ),
+              decoration: BoxDecoration(color: _blue, shape: BoxShape.circle),
             ),
           ),
 
           Expanded(child: _DashedLine(color: AppTheme.titleText(context))),
 
           Transform.translate(
-            offset: const Offset(12, 0),
+            offset: Offset(12, 0),
             child: Container(
               width: 24,
               height: 24,
