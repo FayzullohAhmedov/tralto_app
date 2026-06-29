@@ -4,6 +4,7 @@ import 'package:travel_app/components/calendar_widget.dart';
 import 'package:travel_app/models/app_theme.dart';
 import 'package:travel_app/pages/home/confirmation_page.dart';
 import 'package:travel_app/pages/home/flight_page.dart';
+import 'package:travel_app/pages/home/flight_trip.dart' show FlightTrip;
 import 'package:travel_app/pages/home/home_page.dart';
 import 'package:travel_app/pages/home/payment_method_page.dart';
 import 'package:travel_app/pages/home/payment_page.dart';
@@ -37,7 +38,7 @@ class MyApp extends StatelessWidget {
       darkTheme: .dark(),
       themeMode: .system,
       debugShowCheckedModeBanner: false,
-      home: PlacesDetailsPage(),
+      home: FlightTrip(),
     );
   }
 }
