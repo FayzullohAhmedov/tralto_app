@@ -3,11 +3,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:latlong2/latlong.dart';
+import 'package:travel_app/components/hotel_detail_bottom_sheet.dart';
 import 'package:travel_app/models/app_theme.dart';
 import 'package:travel_app/pages/home/confirmation_page.dart';
 import 'package:travel_app/pages/home/payment_page.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../components/calendar_widget.dart';
+import '../../components/flight_detail_bottom_sheet.dart';
 
 class FlightTrip extends StatelessWidget {
   const FlightTrip({super.key});
@@ -226,7 +228,7 @@ class FlightTrip extends StatelessWidget {
                                   isScrollControlled: true,
                                   backgroundColor: Colors.transparent,
                                   builder: (context) {
-                                    return const FlightDetailsBottomSheet();
+                                    return  FlightDetailsBottomSheet();
                                   },
                                 );
                               },
@@ -244,27 +246,13 @@ class FlightTrip extends StatelessWidget {
                             ),
                             GestureDetector(
                               onTap: () {
+
                                 showModalBottomSheet(
-                                  isScrollControlled: true,
                                   context: context,
+                                  isScrollControlled: true,
+                                  backgroundColor: Colors.transparent,
                                   builder: (context) {
-                                    return Container(
-                                      width: double.infinity,
-                                      child: Column(
-                                        crossAxisAlignment: .start,
-                                        mainAxisAlignment: .center,
-                                        mainAxisSize: .min,
-                                        children: [
-                                          Text(
-                                            "Hotel Details",
-                                            style: GoogleFonts.ubuntu(
-                                              fontSize: 25,
-                                              fontWeight: .bold,
-                                            ),
-                                          ),
-                                        ],
-                                      ),
-                                    );
+                                    return  HotelDetailsBottomSheet();
                                   },
                                 );
                               },
@@ -548,170 +536,6 @@ class FlightTrip extends StatelessWidget {
         SizedBox(height: 10),
         Text(title),
       ],
-    );
-  }
-}
-
-class FlightDetailsBottomSheet extends StatelessWidget {
-  const FlightDetailsBottomSheet({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      height: MediaQuery.of(context).size.height * .8,
-      decoration: BoxDecoration(
-        color: AppTheme.scaffold(context),
-        borderRadius: BorderRadius.vertical(top: Radius.circular(40)),
-      ),
-      child: Padding(
-        padding: EdgeInsets.all(20),
-        child: Column(
-          children: [
-            Row(
-              children: [
-                GestureDetector(
-                  onTap: () {
-                    Navigator.pop(context);
-                  },
-                  child: Container(
-                    height: 40,
-                    width: 40,
-                    decoration: BoxDecoration(
-                      border: Border.all(color: AppTheme.titleText(context)),
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Icon(
-                      Icons.close,
-                      color: AppTheme.titleText(context),
-                    ),
-                  ),
-                ),
-                Spacer(),
-                Text(
-                  "Flight Details",
-                  style: GoogleFonts.ubuntu(
-                    color: AppTheme.titleText(context),
-                    fontSize: 28,
-                    fontWeight: FontWeight.bold,
-                  ),
-                ),
-                Spacer(),
-              ],
-            ),
-            SizedBox(height: 30),
-            Expanded(
-              child: ListView.builder(
-                itemCount: 5,
-                itemBuilder: (context, index) {
-                  return Container(
-                    margin: EdgeInsets.only(bottom: 20),
-                    padding: EdgeInsets.all(20),
-                    decoration: BoxDecoration(
-                      color: AppTheme.container(context),
-                      borderRadius: BorderRadius.circular(25),
-                      boxShadow: [
-                        BoxShadow(color: Colors.black12, blurRadius: 10),
-                      ],
-                    ),
-                    child: Column(
-                      children: [
-                        Row(
-                          children: [
-                            Text(
-                              "NYC",
-                              style: TextStyle(
-                                color: Colors.orange,
-                                fontSize: 24,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                            Spacer(),
-                            Icon(Icons.flight, color: Colors.blue),
-                            Spacer(),
-                            Text(
-                              "SIN",
-                              style: TextStyle(
-                                color: Colors.deepPurple,
-                                fontSize: 24,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ],
-                        ),
-                        SizedBox(height: 10),
-                        Row(
-                          children: [
-                            Text("New York"),
-                            Spacer(),
-                            Text(
-                              "06h 30m",
-                              style: TextStyle(fontWeight: FontWeight.bold),
-                            ),
-                            Spacer(),
-                            Text("Singapore"),
-                          ],
-                        ),
-                        SizedBox(height: 20),
-                        Row(
-                          children: [
-                            Text(
-                              "19:00",
-                              style: TextStyle(
-                                fontSize: 24,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                            Spacer(),
-                            Text(
-                              "01:30",
-                              style: TextStyle(
-                                fontSize: 24,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ],
-                        ),
-                        SizedBox(height: 15),
-                        Divider(),
-                        SizedBox(height: 15),
-                        Row(
-                          children: [
-                            Container(
-                              height: 55,
-                              width: 55,
-                              decoration: BoxDecoration(
-                                color: Colors.grey.shade300,
-                                shape: BoxShape.circle,
-                              ),
-                            ),
-                            SizedBox(width: 15),
-                            Expanded(
-                              child: Text(
-                                "American Airlines",
-                                style: TextStyle(
-                                  fontSize: 20,
-                                  fontWeight: FontWeight.w500,
-                                ),
-                              ),
-                            ),
-                            Text(
-                              "\$160",
-                              style: TextStyle(
-                                fontSize: 26,
-                                fontWeight: FontWeight.bold,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ],
-                    ),
-                  );
-                },
-              ),
-            ),
-          ],
-        ),
-      ),
     );
   }
 }
