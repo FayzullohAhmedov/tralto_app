@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:travel_app/pages/home/home_page.dart';
+import 'package:travel_app/pages/home/my_trip_page.dart';
+import 'package:travel_app/pages/home/saved_page.dart';
+import 'package:travel_app/pages/home/settings_page.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
@@ -13,9 +16,9 @@ class _MainPageState extends State<MainPage> {
 
   List<Widget> pages = [
     HomePage(),
-    Container(color: Colors.yellow),
-    Container(color: Colors.red),
-    Container(color: Colors.orange),
+    MyTripScreen(),
+    SavedPage(),
+    SettingsPage(),
   ];
 
   void onTap(int index) {
