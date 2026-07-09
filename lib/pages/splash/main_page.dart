@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:travel_app/pages/home/home_page.dart';
 import 'package:travel_app/pages/home/my_trip_page.dart';
@@ -37,15 +38,15 @@ class _MainPageState extends State<MainPage> {
         type: BottomNavigationBarType.fixed,
         selectedItemColor: Colors.blue,
         items: [
-          BottomNavigationBarItem(icon: Icon(Icons.home_filled), label: "Home"),
+          BottomNavigationBarItem(icon: Icon(Icons.home_filled), label: "Home".tr()),
           BottomNavigationBarItem(
             icon: Icon(Icons.map_outlined),
-            label: "My Trip",
+            label: "My Trip".tr(),
           ),
-          BottomNavigationBarItem(icon: Icon(Icons.bookmark), label: "Saved"),
+          BottomNavigationBarItem(icon: Icon(Icons.bookmark), label: "Saved".tr()),
           BottomNavigationBarItem(
             icon: Icon(Icons.settings),
-            label: "Settings",
+            label: "Settings".tr(),
           ),
         ],
       ),

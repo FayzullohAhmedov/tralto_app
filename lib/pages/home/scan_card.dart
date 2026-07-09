@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/pages/home/payment_page.dart';
@@ -15,7 +16,7 @@ class _ScanCardState extends State<ScanCard> {
     return Scaffold(
       appBar: AppBar(
         centerTitle: true,
-        title: Text("Scan Card", style: GoogleFonts.ubuntu(fontWeight: .bold)),
+        title: Text("Scan Card".tr(), style: GoogleFonts.ubuntu(fontWeight: .bold)),
       ),
       body: Padding(
         padding: .all(20),
@@ -24,7 +25,7 @@ class _ScanCardState extends State<ScanCard> {
           mainAxisAlignment: .spaceBetween,
           children: [
             Text(
-              "Please hold the card inside the frame to start the card scanning",
+              "Please hold the card inside the frame to start the card scanning".tr(),
               style: GoogleFonts.ubuntu(color: Colors.grey, fontSize: 22),
             ),
             Center(
@@ -150,7 +151,7 @@ class _ScanCardState extends State<ScanCard> {
                   child: Container(
                     alignment: .center,
                     child: Text(
-                      "Continue",
+                      "Continue".tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 20,
                         fontWeight: .bold,

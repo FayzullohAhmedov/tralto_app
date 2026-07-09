@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -17,6 +18,38 @@ class _MyTripScreenState extends State<MyTripScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      appBar: AppBar(
+        centerTitle: true,
+        leading: Center(
+          child: Container(
+            margin: EdgeInsets.only(left: 20),
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(8),
+              color: Colors.orange,
+            ),
+            child: Image.asset("assets/images/img_2.png"),
+          ),
+        ),
+        title: Text(
+          "My Trip".tr(),
+          style: GoogleFonts.ubuntu(
+            color: AppTheme.titleText(context),
+            fontWeight: .bold,
+          ),
+        ),
+        actions: [
+          IconButton(
+            onPressed: () {},
+            icon: Icon(
+              Icons.grid_view_rounded,
+              color: AppTheme.titleText(context),
+            ),
+          ),
+        ],
+        backgroundColor: AppTheme.scaffold(context),
+      ),
       backgroundColor: AppTheme.scaffold(context),
       body: SafeArea(
         child: Padding(
@@ -24,8 +57,6 @@ class _MyTripScreenState extends State<MyTripScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              _buildHeader(),
-              const SizedBox(height: 20),
               _buildTabSelector(),
               const SizedBox(height: 20),
               Expanded(child: _buildTabContent()),
@@ -36,73 +67,25 @@ class _MyTripScreenState extends State<MyTripScreen> {
     );
   }
 
-  Widget _buildHeader() {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-      children: [
-        Container(
-          width: 44,
-          height: 44,
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            border: Border.all(color: Colors.orange, width: 2),
-            image: const DecorationImage(
-              image: NetworkImage('https://i.pravatar.cc/100?img=12'),
-              fit: BoxFit.cover,
-            ),
-          ),
-        ),
-        Text(
-          'MyTrip',
-          style: GoogleFonts.ubuntu(
-            fontSize: 18,
-            fontWeight: FontWeight.w700,
-            color: AppTheme.titleText(context),
-          ),
-        ),
-        Container(
-          width: 44,
-          height: 44,
-          decoration: BoxDecoration(
-            color: AppTheme.titleText(context),
-            borderRadius: BorderRadius.circular(14),
-            boxShadow: [
-              BoxShadow(
-                color: Colors.black.withOpacity(0.05),
-                blurRadius: 8,
-                offset: Offset(0, 2),
-              ),
-            ],
-          ),
-          child: Icon(
-            Icons.grid_view_rounded,
-            size: 20,
-            color: AppTheme.scaffold(context),
-          ),
-        ),
-      ],
-    );
-  }
-
   Widget _buildTabSelector() {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
       children: [
         _TabItem(
           emoji: '📦',
-          label: 'Packages',
+          label: 'Packages'.tr(),
           isSelected: _selectedTab == _TripTab.packages,
           onTap: () => setState(() => _selectedTab = _TripTab.packages),
         ),
         _TabItem(
           emoji: '✈️',
-          label: 'Flight',
+          label: 'Flight'.tr(),
           isSelected: _selectedTab == _TripTab.flight,
           onTap: () => setState(() => _selectedTab = _TripTab.flight),
         ),
         _TabItem(
           emoji: '🏨',
-          label: 'Hotel',
+          label: 'Hotel'.tr(),
           isSelected: _selectedTab == _TripTab.hotel,
           onTap: () => setState(() => _selectedTab = _TripTab.hotel),
         ),
@@ -121,7 +104,6 @@ class _MyTripScreenState extends State<MyTripScreen> {
     }
   }
 }
-
 
 class _TabItem extends StatelessWidget {
   final String emoji;
@@ -181,7 +163,6 @@ class _TabItem extends StatelessWidget {
     );
   }
 }
-
 
 class _FlightTabView extends StatelessWidget {
   const _FlightTabView();
@@ -320,7 +301,10 @@ class _FlightTicketCard extends StatelessWidget {
             children: [
               Text(
                 fromCity,
-                style: GoogleFonts.ubuntu(color: Colors.grey.shade500, fontSize: 12),
+                style: GoogleFonts.ubuntu(
+                  color: Colors.grey.shade500,
+                  fontSize: 12,
+                ),
               ),
               Text(
                 duration,
@@ -446,7 +430,6 @@ class _DashedLinePainter extends CustomPainter {
   bool shouldRepaint(covariant _DashedLinePainter oldDelegate) => false;
 }
 
-
 class _PackagesTabView extends StatefulWidget {
   const _PackagesTabView();
 
@@ -478,7 +461,7 @@ class _PackagesTabViewState extends State<_PackagesTabView> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          'Result found (${_packages.length.toString().padLeft(2, '0')})',
+          'Result found (${_packages.length.toString().padLeft(2, '0')})'.tr(),
           style: const TextStyle(
             fontSize: 14,
             fontWeight: FontWeight.w600,

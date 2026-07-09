@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -46,7 +47,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
       appBar: AppBar(
         backgroundColor: AppTheme.scaffold(context),
         title: Text(
-          "Security",
+          "Security".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: FontWeight.bold,
             color: AppTheme.titleText(context),
@@ -62,7 +63,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
             Row(
               children: [
                 Text(
-                  "New Password",
+                  "New Password".tr(),
                   style: GoogleFonts.ubuntu(
                     fontSize: 22,
                     color: AppTheme.titleText(context),
@@ -73,7 +74,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
             ),
             SizedBox(height: 10),
             Text(
-              "Your password must  different from your previous password",
+              "Your password must  different from your previous password".tr(),
               style: GoogleFonts.ubuntu(color: Colors.grey),
             ),
             SizedBox(height: 40),
@@ -86,7 +87,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 15),
                     child: Text(
-                      "Password",
+                      "Password".tr(),
                       style: GoogleFonts.ubuntu(
                         color: AppTheme.titleText(context),
                         fontWeight: FontWeight.bold,
@@ -98,8 +99,8 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
                   BuildTextFeild(
                     password: confirmPasswordController.text,
                     controller: passwordController,
-                    type: "password",
-                    hintText: "Type your password",
+                    type: "password".tr(),
+                    hintText: "Type your password".tr(),
                     prefixIcons: Icons.lock_outline,
                     suffixIcon: isVisible
                         ? Icons.visibility
@@ -115,7 +116,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 13),
                     child: Text(
-                      "Confirm Password",
+                      "Confirm Password".tr(),
                       style: GoogleFonts.ubuntu(
                         color: AppTheme.titleText(context),
                         fontWeight: FontWeight.bold,
@@ -127,8 +128,8 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
                   BuildTextFeild(
                     password: passwordController.text,
                     controller: confirmPasswordController,
-                    type: "confirmpassword",
-                    hintText: "Re-type your password",
+                    type: "confirmpassword".tr(),
+                    hintText: "Re-type your password".tr(),
                     prefixIcons: Icons.lock_outline,
                     suffixIcon: isVisible
                         ? Icons.visibility
@@ -161,7 +162,7 @@ class _SetNewPasswordPageState extends State<SetNewPasswordPage> {
                   child: Container(
                     alignment: .center,
                     child: Text(
-                      "Continue",
+                      "Continue".tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 20,
                         fontWeight: .bold,

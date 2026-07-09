@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -63,7 +64,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                         mainAxisAlignment: .spaceBetween,
                         children: [
                           Text(
-                            "The Lind Boracay Resort",
+                            "The Lind Boracay Resort".tr(),
                             style: GoogleFonts.ubuntu(
                               fontSize: 24,
                               fontWeight: FontWeight.bold,
@@ -101,7 +102,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                             style: TextStyle(color: Colors.blue, fontSize: 19),
                           ),
                           Text(
-                            "/Person",
+                            "/Person".tr(),
                             style: TextStyle(color: Colors.grey, fontSize: 19),
                           ),
                         ],
@@ -179,7 +180,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                           Expanded(
                             child: ElevatedButton(
                               onPressed: () {},
-                              child: Text("Check Availability"),
+                              child: Text("Check Availability".tr(),style: GoogleFonts.ubuntu(),),
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.blue,
                                 foregroundColor: Colors.white,

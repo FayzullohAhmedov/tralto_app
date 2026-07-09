@@ -1,5 +1,6 @@
 import 'dart:js_interop';
 
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/components/firstcarwidget.dart';
@@ -13,6 +14,7 @@ import 'package:travel_app/models/listcard.dart';
 import 'package:travel_app/models/listcard.dart';
 import 'package:travel_app/models/listcard.dart';
 import 'package:travel_app/models/second_card.dart';
+import 'package:travel_app/pages/home/flight_page.dart';
 import 'package:travel_app/pages/home/popular_page.dart';
 
 class HomePage extends StatefulWidget {
@@ -184,7 +186,7 @@ class _HomePageState extends State<HomePage> {
                 alignment: Alignment.bottomLeft,
                 padding: EdgeInsets.only(bottom: 10, left: 20),
                 child: Text(
-                  "Explore the\nBeautiful World",
+                  "Explore the\nBeautiful World".tr(),
                   style: GoogleFonts.ubuntu(
                     color: AppTheme.titleText(context),
                     fontWeight: FontWeight.bold,
@@ -205,7 +207,10 @@ class _HomePageState extends State<HomePage> {
                 itemBuilder: (context, index) {
                   var map = chips[index];
                   return GestureDetector(
-                    onTap: () => onTap(index),
+                    onTap: () {
+                      Navigator.push(context, MaterialPageRoute(builder: (context)=>FlightPage()));
+                      onTap(index);
+                      },
                     child: Column(
                       crossAxisAlignment: .center,
                       mainAxisSize: .min,
@@ -254,7 +259,7 @@ class _HomePageState extends State<HomePage> {
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text(
-                      '122 Packages',
+                      '${Cards.length} Packages'.tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 16,
                         fontWeight: FontWeight.w700,
@@ -271,7 +276,7 @@ class _HomePageState extends State<HomePage> {
                         );
                       },
                       child: Text(
-                        "See All",
+                        "See All".tr(),
                         style: GoogleFonts.ubuntu(
                           color: Colors.indigo,
                           fontWeight: .bold,
@@ -305,7 +310,7 @@ class _HomePageState extends State<HomePage> {
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text(
-                      'Popular Packages',
+                      'Popular Packages'.tr(),
                       style: GoogleFonts.ubuntu(
                         color: AppTheme.titleText(context),
                         fontSize: 16,
@@ -322,7 +327,7 @@ class _HomePageState extends State<HomePage> {
                         );
                       },
                       child: Text(
-                        "See All",
+                        "See All".tr(),
                         style: GoogleFonts.ubuntu(
                           color: Colors.indigo,
                           fontWeight: .bold,
@@ -365,7 +370,7 @@ class _HomePageState extends State<HomePage> {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Text(
-                    'Top Packages',
+                    'Top Packages'.tr(),
                     style: GoogleFonts.ubuntu(
                       fontSize: 16,
                       fontWeight: FontWeight.w700,
@@ -380,7 +385,7 @@ class _HomePageState extends State<HomePage> {
                       );
                     },
                     child: Text(
-                      "See All",
+                      "See All".tr(),
                       style: GoogleFonts.ubuntu(
                         color: Colors.indigo,
                         fontWeight: .bold,
@@ -422,7 +427,7 @@ class MyDelegete extends SliverPersistentHeaderDelegate {
             child: TextField(
               decoration: InputDecoration(
                 prefixIcon: Icon(Icons.search),
-                hintText: "Search packages",
+                hintText: "Search packages".tr(),
                 enabledBorder: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(20),
                   borderSide: BorderSide.none,

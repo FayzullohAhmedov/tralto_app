@@ -1,5 +1,7 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:travel_app/models/app_theme.dart';
 import 'package:travel_app/pages/register/sign_in_page.dart';
 
 class OnboardingPage extends StatelessWidget {
@@ -31,17 +33,17 @@ class OnboardingPage extends StatelessWidget {
               children: [
                 SizedBox(height: 50),
                 Text(
-                  "Welcome Back!",
-                  style: GoogleFonts.elmsSans(
-                    color: Colors.black,
+                  "Welcome Back!".tr(),
+                  style: GoogleFonts.ubuntu(
+                    color: AppTheme.titleText(context),
                     fontSize: 34,
                     fontWeight: FontWeight.w500,
                   ),
                 ),
                 SizedBox(height: 20),
                 Text(
-                  "Explore the new experience with Tralto",
-                  style: TextStyle(color: Colors.black54, fontSize: 18),
+                  "Explore the new experience with Tralto".tr(),
+                  style: GoogleFonts.ubuntu(color: AppTheme.titleText(context), fontSize: 18),
                 ),
                 SizedBox(height: 40),
                 ElevatedButton.icon(
@@ -51,7 +53,7 @@ class OnboardingPage extends StatelessWidget {
                       MaterialPageRoute(builder: (context) => SignInPage()),
                     );
                   },
-                  label: Text("Continue With Email"),
+                  label: Text("Continue With Email".tr(),),
                   icon: Icon(Icons.email),
                   style: ElevatedButton.styleFrom(
                     minimumSize: Size(double.infinity, 50),
@@ -62,7 +64,7 @@ class OnboardingPage extends StatelessWidget {
                 SizedBox(height: 10),
                 ElevatedButton.icon(
                   onPressed: () {},
-                  label: Text("Continue With Google"),
+                  label: Text("Continue With Google".tr()),
                   icon: Image.asset("assets/images/img_1.png", width: 20),
                   style: ElevatedButton.styleFrom(
                     minimumSize: Size(double.infinity, 50),

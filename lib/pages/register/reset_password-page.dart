@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -38,7 +39,7 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
       appBar: AppBar(
         backgroundColor: AppTheme.scaffold(context),
         title: Text(
-          "Security",
+          "Security".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: FontWeight.bold,
             color: AppTheme.titleText(context),
@@ -54,7 +55,7 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
             Row(
               children: [
                 Text(
-                  "Reset Password",
+                  "Reset Password".tr(),
                   style: GoogleFonts.ubuntu(
                     fontSize: 22,
                     color: AppTheme.titleText(context),
@@ -65,14 +66,14 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
             ),
             SizedBox(height: 10),
             Text(
-              "Please enter your email address to request a password reset",
+              "Please enter your email address to request a password reset".tr(),
               style: GoogleFonts.ubuntu(color: Colors.grey),
             ),
             SizedBox(height: 40),
             Padding(
               padding: EdgeInsets.symmetric(horizontal: 15),
               child: Text(
-                "Email",
+                "Email".tr(),
                 style: GoogleFonts.ubuntu(
                   color: AppTheme.titleText(context),
                   fontWeight: FontWeight.bold,
@@ -83,7 +84,7 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
             SizedBox(height: 10),
             BuildTextFeild(
               controller: emailController,
-              hintText: "Type your email",
+              hintText: "Type your email".tr(),
               prefixIcons: Icons.email_outlined,
             ),
             Spacer(),
@@ -97,7 +98,7 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
                     MaterialPageRoute(
                       builder: (context) => VertificationPage(
                         email: emailController.text,
-                        type: "reset",
+                        type: "reset".tr(),
                       ),
                     ),
                   );
@@ -112,7 +113,7 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
                   child: Container(
                     alignment: .center,
                     child: Text(
-                      "Continue",
+                      "Continue".tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 20,
                         fontWeight: .bold,

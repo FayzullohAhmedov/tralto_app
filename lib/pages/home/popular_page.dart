@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -74,7 +75,7 @@ class _PopularPageState extends State<PopularPage> {
             return AlertDialog(
               shape: RoundedRectangleBorder(borderRadius: .circular(20)),
               title: Text(
-                "Sort By",
+                "Sort By".tr(),
                 style: GoogleFonts.ubuntu(
                   color: AppTheme.titleText(context),
                   fontWeight: .bold,
@@ -84,7 +85,7 @@ class _PopularPageState extends State<PopularPage> {
                 mainAxisSize: .min,
                 children: [
                   _buildOption(
-                    title: "Price",
+                    title: "Price".tr(),
                     selected: selectedIndex == 0,
                     onTap: () {
                       setState(() => selectedIndex = 0);
@@ -92,7 +93,7 @@ class _PopularPageState extends State<PopularPage> {
                   ),
                   SizedBox(height: 12),
                   _buildOption(
-                    title: "Price",
+                    title: "Price".tr(),
                     selected: selectedIndex == 0,
                     onTap: () {
                       setState(() => selectedIndex = 0);
@@ -100,7 +101,7 @@ class _PopularPageState extends State<PopularPage> {
                   ),
                   SizedBox(height: 12),
                   _buildOption(
-                    title: "Price",
+                    title: "Price".tr(),
                     selected: selectedIndex == 0,
                     onTap: () {
                       setState(() => selectedIndex = 0);
@@ -114,7 +115,7 @@ class _PopularPageState extends State<PopularPage> {
                     Navigator.pop(context);
                   },
                   child: Text(
-                    "Cancel",
+                    "Cancel".tr(),
                     style: GoogleFonts.ubuntu(
                       color: AppTheme.titleText(context),
                     ),
@@ -125,7 +126,7 @@ class _PopularPageState extends State<PopularPage> {
                     Navigator.pop(context);
                   },
                   child: Text(
-                    "Apply",
+                    "Apply".tr(),
                     style: GoogleFonts.ubuntu(
                       color: AppTheme.titleText(context),
                     ),
@@ -174,7 +175,7 @@ class _PopularPageState extends State<PopularPage> {
         backgroundColor: AppTheme.scaffold(context),
         centerTitle: true,
         title: Text(
-          "Popular Packages",
+          "Popular Packages".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: .bold,
             color: AppTheme.titleText(context),
@@ -189,7 +190,7 @@ class _PopularPageState extends State<PopularPage> {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(
-                  "Result found (${Cards.length})",
+                  "Result found (${Cards.length})".tr(),
                   style: GoogleFonts.ubuntu(
                     color: AppTheme.titleText(context),
                     fontSize: 20,

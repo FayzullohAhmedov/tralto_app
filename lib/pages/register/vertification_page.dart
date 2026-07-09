@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_otp_kit/flutter_otp_kit.dart';
@@ -5,6 +6,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:sms_autofill/sms_autofill.dart';
 import 'package:travel_app/models/app_theme.dart';
 import 'package:travel_app/pages/register/set_new_password_page.dart';
+import 'package:travel_app/pages/splash/main_page.dart';
 
 class VertificationPage extends StatefulWidget {
   String type;
@@ -26,7 +28,7 @@ class _VertificationPageState extends State<VertificationPage> {
       appBar: AppBar(
         backgroundColor: AppTheme.scaffold(context),
         title: Text(
-          "Verification",
+          "Verification".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: FontWeight.bold,
             color: AppTheme.titleText(context),
@@ -55,7 +57,7 @@ class _VertificationPageState extends State<VertificationPage> {
             ),
             SizedBox(height: 10),
             Text(
-              "We've send you the verification code on",
+              "We've send you the verification code on".tr(),
               style: GoogleFonts.ubuntu(color: Colors.grey),
             ),
             Text(
@@ -64,9 +66,9 @@ class _VertificationPageState extends State<VertificationPage> {
             ),
             SizedBox(height: 30),
             OtpKit(
-              fieldCount: 4,
+              fieldCount: 6,
               buttonBorderRadius: 30,
-              buttonText: "Confirm",
+              buttonText: "Confirm".tr(),
               fieldConfig: OtpFieldConfig(
                 fieldWidth: 60,
                 fieldHeight: 60,
@@ -77,8 +79,8 @@ class _VertificationPageState extends State<VertificationPage> {
                 fieldFontWeight: FontWeight.bold,
               ),
               onVerify: (otp) async {
-                if (widget.type == "signup") {
-                } else if (widget.type == "reset") {
+                if (widget.type == "signup") {} else
+                if (widget.type == "reset") {
                   Navigator.push(
                     context,
                     MaterialPageRoute(
@@ -88,7 +90,10 @@ class _VertificationPageState extends State<VertificationPage> {
                 }
                 return true;
               },
-              onResend: () {},
+              onResend: () {
+                Navigator.push(context,
+                    MaterialPageRoute(builder: (context) => MainPage()));
+              },
             ),
           ],
         ),

@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -24,15 +25,15 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
         appBar: AppBar(
           bottom: TabBar(
             tabs: [
-              Tab(text: "Round Trip"),
-              Tab(text: "One Way"),
-              Tab(text: "Multicity"),
+              Tab(text: "Round Trip".tr()),
+              Tab(text: "One Way".tr()),
+              Tab(text: "Multicity".tr()),
             ],
           ),
           backgroundColor: AppTheme.scaffold(context),
           centerTitle: true,
           title: Text(
-            "Search Flight",
+            "Search Flight".tr(),
             style: GoogleFonts.ubuntu(
               fontWeight: .bold,
               color: AppTheme.titleText(context),
@@ -59,7 +60,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       crossAxisAlignment: .start,
                       children: [
                         Text(
-                          "From (Location)",
+                          "From (Location)".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 14,
                             color: Colors.grey,
@@ -67,7 +68,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                         ),
                         SizedBox(height: 10),
                         Text(
-                          "New York, United America",
+                          "New York, United America".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontSize: 14,
@@ -90,7 +91,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       crossAxisAlignment: .start,
                       children: [
                         Text(
-                          "To (Destination)",
+                          "To (Destination)".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 14,
                             color: Colors.grey,
@@ -126,7 +127,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                             crossAxisAlignment: .start,
                             children: [
                               Text(
-                                "Departure",
+                                "Departure".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 14,
                                   color: Colors.grey,
@@ -134,7 +135,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                               ),
                               SizedBox(height: 10),
                               Text(
-                                "07 June, 2023",
+                                "07 June, 2023".tr(),
                                 style: GoogleFonts.ubuntu(
                                   color: AppTheme.titleText(context),
                                   fontSize: 14,
@@ -161,7 +162,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                             crossAxisAlignment: .start,
                             children: [
                               Text(
-                                "Return",
+                                "Return".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 14,
                                   color: Colors.grey,
@@ -183,7 +184,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                   ),
                   SizedBox(height: 30),
                   Text(
-                    "Class:",
+                    "Class :".tr(),
                     style: GoogleFonts.ubuntu(fontSize: 16, color: Colors.grey),
                   ),
                   SizedBox(height: 15),
@@ -205,7 +206,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                             ),
                             SizedBox(width: 10),
                             Text(
-                              "Economy",
+                              "Economy".tr(),
                               style: GoogleFonts.ubuntu(
                                 color: AppTheme.titleText(context),
                                 fontSize: 16,
@@ -231,7 +232,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                             ),
                             SizedBox(width: 10),
                             Text(
-                              "Business",
+                              "Business".tr(),
                               style: GoogleFonts.ubuntu(
                                 color: AppTheme.titleText(context),
                                 fontSize: 16,
@@ -257,7 +258,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                             ),
                             SizedBox(width: 10),
                             Text(
-                              "Elite",
+                              "Elite".tr(),
                               style: GoogleFonts.ubuntu(
                                 color: AppTheme.titleText(context),
                                 fontSize: 16,
@@ -273,7 +274,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                     mainAxisAlignment: .spaceBetween,
                     children: [
                       Text(
-                        "Person:",
+                        "Person :".tr(),
                         style: GoogleFonts.ubuntu(
                           fontSize: 17,
                           color: Colors.grey,
@@ -335,7 +336,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                   ),
                   SizedBox(height: 20),
                   Text(
-                    "$count Persons",
+                    "$count Persons".tr(),
                     style: GoogleFonts.ubuntu(
                       fontWeight: .bold,
                       fontSize: 25,
@@ -348,7 +349,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                       Icon(Icons.info, size: 17, color: Colors.grey),
                       SizedBox(width: 15),
                       Text(
-                        "Every person you add it will be \$520",
+                        "Every person you add it will be \$520".tr(),
                         style: GoogleFonts.ubuntu(
                           fontSize: 17,
                           color: Colors.grey,
@@ -379,7 +380,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                         child: Container(
                           alignment: .center,
                           child: Text(
-                            "Search Flight",
+                            "Search Flight".tr(),
                             style: GoogleFonts.ubuntu(
                               fontSize: 20,
                               fontWeight: .bold,
@@ -405,8 +406,8 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                 ],
               ),
             ),
-            Center(child: Text("One Way")),
-            Center(child: Text("Multicity")),
+            Center(child: Text("One Way".tr())),
+            Center(child: Text("Multicity".tr())),
           ],
         ),
       ),

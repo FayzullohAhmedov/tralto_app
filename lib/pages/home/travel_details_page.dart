@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
@@ -47,7 +48,7 @@ class TravelDetailsPage extends StatelessWidget {
                           children: [
                             Expanded(
                               child: Text(
-                                "The Lind Boracay Resort",
+                                "The Lind Boracay Resort".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 24,
                                   fontWeight: FontWeight.bold,
@@ -75,7 +76,7 @@ class TravelDetailsPage extends StatelessWidget {
                             Icon(Icons.location_on, color: Colors.orange),
                             SizedBox(width: 5),
                             Text(
-                              "East Evritania, Singapore",
+                              "East Evritania, Singapore".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.grey),
                             ),
                             Spacer(),
@@ -88,7 +89,7 @@ class TravelDetailsPage extends StatelessWidget {
                               ),
                             ),
                             Text(
-                              "/Person",
+                              "/Person".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.grey),
                             ),
                           ],
@@ -224,7 +225,7 @@ class TravelDetailsPage extends StatelessWidget {
                                               ),
                                               Spacer(),
                                               Text(
-                                                "Chek Avialability",
+                                                "Chek Avialability".tr(),
                                                 style: GoogleFonts.ubuntu(
                                                   fontSize: 28,
                                                   fontWeight: FontWeight.bold,
@@ -259,7 +260,7 @@ class TravelDetailsPage extends StatelessWidget {
                                                   crossAxisAlignment: .start,
                                                   children: [
                                                     Text(
-                                                      "June 2021 : 4 Days",
+                                                      "June 2021 : 4 Days".tr(),
                                                       style: GoogleFonts.ubuntu(
                                                         fontSize: 24,
                                                         color:
@@ -274,7 +275,7 @@ class TravelDetailsPage extends StatelessWidget {
                                                     TextButton(
                                                       onPressed: () {},
                                                       child: Text(
-                                                        "Clear Date",
+                                                        "Clear Date".tr(),
                                                         style:
                                                             GoogleFonts.ubuntu(
                                                               color: Colors.red,
@@ -305,7 +306,7 @@ class TravelDetailsPage extends StatelessWidget {
                                                       );
                                                     },
                                                     child: Text(
-                                                      "Next",
+                                                      "Next".tr(),
                                                       style: GoogleFonts.ubuntu(
                                                         fontSize: 18,
                                                         color:
@@ -335,7 +336,7 @@ class TravelDetailsPage extends StatelessWidget {
                                   borderRadius: BorderRadius.circular(35),
                                 ),
                                 child: Text(
-                                  "Check Availability",
+                                  "Check Availability".tr(),
                                   style: GoogleFonts.ubuntu(
                                     color: Colors.white,
                                     fontWeight: FontWeight.bold,
@@ -347,7 +348,7 @@ class TravelDetailsPage extends StatelessWidget {
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "About Trip",
+                          "About Trip".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 24,
                             fontWeight: FontWeight.bold,
@@ -355,12 +356,12 @@ class TravelDetailsPage extends StatelessWidget {
                           ),
                         ),
                         SizedBox(height: 15),
-                        Text(
-                          "The Lind Boracay resort has its own train station and can be reached "
-                          "from ether lau spezia or levantonipo.From la spezia, take the local train trendo "
-                          "regionale in the direction of sestrin "
-                          "levante and get off at the first stop. From levanto, take the regional train in "
-                          "directionof la spezia centrale",
+                        Text("""
+                          The Lind Boracay resort has its own train station and can be reached 
+                          from ether lau spezia or levantonipo.From la spezia, take the local train trendo 
+                          regionale in the direction of sestrin 
+                          levante and get off at the first stop. From levanto, take the regional train in 
+                          directionof la spezia centrale""".tr(),
                           style: GoogleFonts.ubuntu(
                             height: 1.7,
                             color: Colors.grey,
@@ -368,7 +369,7 @@ class TravelDetailsPage extends StatelessWidget {
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "What's Included?",
+                          "What's Included?".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontSize: 24,
@@ -392,14 +393,14 @@ class TravelDetailsPage extends StatelessWidget {
                               },
                               child: includeItem(
                                 "assets/images/img_4.png",
-                                "Flight",
+                                "Flight".tr(),
                               ),
                             ),
                             GestureDetector(
                               onTap: () {},
                               child: includeItem(
                                 "assets/images/img_1.png",
-                                "Transfer",
+                                "Transfer".tr(),
                               ),
                             ),
                             GestureDetector(
@@ -416,7 +417,7 @@ class TravelDetailsPage extends StatelessWidget {
                                         mainAxisSize: .min,
                                         children: [
                                           Text(
-                                            "Hotel Details",
+                                            "Hotel Details".tr(),
                                             style: GoogleFonts.ubuntu(
                                               fontSize: 25,
                                               fontWeight: .bold,
@@ -430,21 +431,21 @@ class TravelDetailsPage extends StatelessWidget {
                               },
                               child: includeItem(
                                 "assets/images/img_6.png",
-                                "Hotel",
+                                "Hotel".tr(),
                               ),
                             ),
                             GestureDetector(
                               onTap: () {},
                               child: includeItem(
                                 "assets/images/img_1.png",
-                                "Food",
+                                "Food".tr(),
                               ),
                             ),
                           ],
                         ),
                         SizedBox(height: 40),
                         Text(
-                          "Image and Videos",
+                          "Image and Videos".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontWeight: FontWeight.bold,
@@ -543,14 +544,14 @@ class TravelDetailsPage extends StatelessWidget {
                             ),
                             onPressed: () {},
                             child: Text(
-                              "See all 156 Photo",
+                              "See all 156 Photo".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.indigo),
                             ),
                           ),
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "Chek in Map",
+                          "Chek in Map".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 25,
                             fontWeight: .bold,
@@ -636,7 +637,7 @@ class TravelDetailsPage extends StatelessWidget {
                               child: Container(
                                 alignment: .center,
                                 child: Text(
-                                  "Book Now",
+                                  "Book Now".tr(),
                                   style: GoogleFonts.ubuntu(
                                     fontSize: 20,
                                     fontWeight: .bold,
@@ -748,7 +749,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                 ),
                 Spacer(),
                 Text(
-                  "Flight Details",
+                  "Flight Details".tr(),
                   style: GoogleFonts.ubuntu(
                     color: AppTheme.titleText(context),
                     fontSize: 28,

@@ -1,7 +1,9 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
+import 'package:travel_app/pages/register/sign_in_page.dart';
 import 'package:travel_app/pages/register/vertification_page.dart';
 
 import '../../components/build_signin_button.dart';
@@ -48,7 +50,7 @@ class _SignUpPageState extends State<SignUpPage> {
       appBar: AppBar(
         backgroundColor: AppTheme.scaffold(context),
         title: Text(
-          "Sign In",
+          "Sign In".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: FontWeight.bold,
             color: AppTheme.titleText(context),
@@ -78,7 +80,7 @@ class _SignUpPageState extends State<SignUpPage> {
               ),
               SizedBox(height: 10),
               Text(
-                "Give credentials to sign in your account",
+                "Give credentials to sign in your account".tr(),
                 style: GoogleFonts.ubuntu(color: Colors.grey),
               ),
               SizedBox(height: 15),
@@ -90,7 +92,7 @@ class _SignUpPageState extends State<SignUpPage> {
                     Padding(
                       padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
-                        "Full Name",
+                        "Full Name".tr(),
                         style: GoogleFonts.ubuntu(
                           color: AppTheme.titleText(context),
                           fontWeight: FontWeight.bold,
@@ -100,15 +102,15 @@ class _SignUpPageState extends State<SignUpPage> {
                     ),
                     SizedBox(height: 10),
                     BuildTextFeild(
-                      type: "fullname",
-                      hintText: "Type your fullname",
+                      type: "fullname".tr(),
+                      hintText: "Type your fullname".tr(),
                       prefixIcons: Icons.person_2_outlined,
                     ),
                     SizedBox(height: 10),
                     Padding(
                       padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
-                        "Email",
+                        "Email".tr(),
                         style: GoogleFonts.ubuntu(
                           color: AppTheme.titleText(context),
                           fontWeight: FontWeight.bold,
@@ -119,14 +121,14 @@ class _SignUpPageState extends State<SignUpPage> {
                     SizedBox(height: 10),
                     BuildTextFeild(
                       controller: emailController,
-                      hintText: "Type your email",
+                      hintText: "Type your email".tr(),
                       prefixIcons: Icons.email_outlined,
                     ),
                     SizedBox(height: 10),
                     Padding(
                       padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
-                        "Password",
+                        "Password".tr(),
                         style: GoogleFonts.ubuntu(
                           color: AppTheme.titleText(context),
                           fontWeight: FontWeight.bold,
@@ -138,8 +140,8 @@ class _SignUpPageState extends State<SignUpPage> {
                     BuildTextFeild(
                       password: confirmPasswordController.text,
                       controller: passwordController,
-                      type: "password",
-                      hintText: "Type your password",
+                      type: "password".tr(),
+                      hintText: "Type your password".tr(),
                       prefixIcons: Icons.lock_outline,
                       suffixIcon: isVisible
                           ? Icons.visibility
@@ -155,7 +157,7 @@ class _SignUpPageState extends State<SignUpPage> {
                     Padding(
                       padding: EdgeInsets.symmetric(horizontal: 13),
                       child: Text(
-                        "Confirm Password",
+                        "Confirm Password".tr(),
                         style: GoogleFonts.ubuntu(
                           color: AppTheme.titleText(context),
                           fontWeight: FontWeight.bold,
@@ -167,8 +169,8 @@ class _SignUpPageState extends State<SignUpPage> {
                     BuildTextFeild(
                       password: passwordController.text,
                       controller: confirmPasswordController,
-                      type: "confirmpassword",
-                      hintText: "Re-type your password",
+                      type: "confirmpassword".tr(),
+                      hintText: "Re-type your password".tr(),
                       prefixIcons: Icons.lock_outline,
                       suffixIcon: isVisible
                           ? Icons.visibility
@@ -186,7 +188,14 @@ class _SignUpPageState extends State<SignUpPage> {
                       height: 56,
                       child: ElevatedButton(
                         onPressed: () {
-                          if (globalKey.currentState!.validate()) {}
+                          if (globalKey.currentState!.validate()) {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => SignInPage(),
+                              ),
+                            );
+                          }
                         },
                         child: Ink(
                           decoration: BoxDecoration(
@@ -198,7 +207,7 @@ class _SignUpPageState extends State<SignUpPage> {
                           child: Container(
                             alignment: .center,
                             child: Text(
-                              "Sign In",
+                              "Sign In".tr(),
                               style: GoogleFonts.ubuntu(
                                 fontSize: 20,
                                 fontWeight: .bold,
@@ -226,7 +235,7 @@ class _SignUpPageState extends State<SignUpPage> {
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Expanded(child: Divider(endIndent: 10, height: 2)),
-                        Text("or continue with"),
+                        Text("or continue with".tr(),style: GoogleFonts.ubuntu(color: Colors.grey),),
                         Expanded(child: Divider(indent: 10)),
                       ],
                     ),
@@ -265,11 +274,11 @@ class _SignUpPageState extends State<SignUpPage> {
                           ),
                           children: [
                             TextSpan(
-                              text: "Already have an account? ",
+                              text: "Already have an account?".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.grey),
                             ),
                             TextSpan(
-                              text: "Sign In",
+                              text: "Sign In".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.orange),
                               recognizer: TapGestureRecognizer()..onTap = () {},
                             ),

@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
@@ -49,7 +50,7 @@ class FlightTrip extends StatelessWidget {
                           children: [
                             Expanded(
                               child: Text(
-                                "Jammu And Kashmir",
+                                "Jammu And Kashmir".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 24,
                                   fontWeight: FontWeight.bold,
@@ -77,7 +78,7 @@ class FlightTrip extends StatelessWidget {
                             Icon(Icons.location_on, color: Colors.orange),
                             SizedBox(width: 5),
                             Text(
-                              "Jammu Kashmir",
+                              "Jammu Kashmir".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.grey),
                             ),
                             Spacer(),
@@ -146,7 +147,7 @@ class FlightTrip extends StatelessWidget {
                                       ),
                                       child: Center(
                                         child: Text(
-                                          "5K+",
+                                          "5K+".tr(),
                                           style: TextStyle(color: Colors.white),
                                         ),
                                       ),
@@ -174,7 +175,7 @@ class FlightTrip extends StatelessWidget {
                             ),
                             SizedBox(width: 10),
                             Text(
-                              "Flight:",
+                              "Flight :".tr(),
                               style: GoogleFonts.ubuntu(
                                 fontSize: 20,
                                 color: AppTheme.titleText(context),
@@ -183,7 +184,7 @@ class FlightTrip extends StatelessWidget {
                             ),
                             SizedBox(width: 20),
                             Text(
-                              "07 June, 10:00 AM GST, 2023",
+                              "07 June, 10:00 AM GST, 2023".tr(),
                               style: GoogleFonts.ubuntu(
                                 fontSize: 20,
                                 color: AppTheme.titleText(context),
@@ -193,7 +194,7 @@ class FlightTrip extends StatelessWidget {
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "About Trip",
+                          "About Trip".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 24,
                             fontWeight: FontWeight.bold,
@@ -202,7 +203,7 @@ class FlightTrip extends StatelessWidget {
                         ),
                         SizedBox(height: 15),
                         Text(
-                          "Kashmir was a region formerly administered by India as a state from 1952 to 2019, constituting the southern and southeastern portion of the larger Kashmir region which has been the subject of dispute between India, Pakistan and China since the mid-20th century.",
+                          "Kashmir was a region formerly administered by India as a state from 1952 to 2019, constituting the southern and southeastern portion of the larger Kashmir region which has been the subject of dispute between India, Pakistan and China since the mid-20th century.".tr(),
                           style: GoogleFonts.ubuntu(
                             height: 1.7,
                             color: Colors.grey,
@@ -210,7 +211,7 @@ class FlightTrip extends StatelessWidget {
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "What's Included?",
+                          "What's Included?".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontSize: 24,
@@ -234,14 +235,14 @@ class FlightTrip extends StatelessWidget {
                               },
                               child: includeItem(
                                 "assets/images/img_4.png",
-                                "Flight",
+                                "Flight".tr(),
                               ),
                             ),
                             GestureDetector(
                               onTap: () {},
                               child: includeItem(
                                 "assets/images/img_1.png",
-                                "Transfer",
+                                "Transfer".tr(),
                               ),
                             ),
                             GestureDetector(
@@ -258,21 +259,21 @@ class FlightTrip extends StatelessWidget {
                               },
                               child: includeItem(
                                 "assets/images/img_6.png",
-                                "Hotel",
+                                "Hotel".tr(),
                               ),
                             ),
                             GestureDetector(
                               onTap: () {},
                               child: includeItem(
                                 "assets/images/img_1.png",
-                                "Food",
+                                "Food".tr(),
                               ),
                             ),
                           ],
                         ),
                         SizedBox(height: 40),
                         Text(
-                          "Image and Videos",
+                          "Image and Videos".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontWeight: FontWeight.bold,
@@ -371,14 +372,14 @@ class FlightTrip extends StatelessWidget {
                             ),
                             onPressed: () {},
                             child: Text(
-                              "See all 156 Photo",
+                              "See all 156 Photo".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.indigo),
                             ),
                           ),
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "Chek in Map",
+                          "Chek in Map".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 25,
                             fontWeight: .bold,
@@ -464,7 +465,7 @@ class FlightTrip extends StatelessWidget {
                               child: Container(
                                 alignment: .center,
                                 child: Text(
-                                  "Book Now",
+                                  "Book Now".tr(),
                                   style: GoogleFonts.ubuntu(
                                     fontSize: 20,
                                     fontWeight: .bold,

@@ -1,8 +1,10 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/pages/register/reset_password-page.dart';
 import 'package:travel_app/pages/register/sign_up_page.dart';
+import 'package:travel_app/pages/splash/main_page.dart';
 
 import '../../components/build_signin_button.dart';
 import '../../components/build_text_feild.dart';
@@ -26,7 +28,7 @@ class _SignInPageState extends State<SignInPage> {
       appBar: AppBar(
         backgroundColor: AppTheme.scaffold(context),
         title: Text(
-          "Sign In",
+          "Sign In".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: FontWeight.bold,
             color: AppTheme.titleText(context),
@@ -55,7 +57,7 @@ class _SignInPageState extends State<SignInPage> {
             ),
             SizedBox(height: 10),
             Text(
-              "Give credentials to sign in your account",
+              "Give credentials to sign in your account".tr(),
               style: TextStyle(color: Colors.grey),
             ),
             SizedBox(height: 15),
@@ -67,7 +69,7 @@ class _SignInPageState extends State<SignInPage> {
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 13),
                     child: Text(
-                      "Email",
+                      "Email".tr(),
                       style: GoogleFonts.ubuntu(
                         color: AppTheme.titleText(context),
                         fontWeight: FontWeight.bold,
@@ -77,14 +79,14 @@ class _SignInPageState extends State<SignInPage> {
                   ),
                   SizedBox(height: 10),
                   BuildTextFeild(
-                    hintText: "Type your email",
+                    hintText: "Type your email".tr(),
                     prefixIcons: Icons.email_outlined,
                   ),
                   SizedBox(height: 10),
                   Padding(
                     padding: EdgeInsets.symmetric(horizontal: 13),
                     child: Text(
-                      "Password",
+                      "Password".tr(),
                       style: GoogleFonts.ubuntu(
                         color: AppTheme.titleText(context),
                         fontWeight: FontWeight.bold,
@@ -94,8 +96,8 @@ class _SignInPageState extends State<SignInPage> {
                   ),
                   SizedBox(height: 10),
                   BuildTextFeild(
-                    type: "password",
-                    hintText: "Type your password",
+                    type: "password".tr(),
+                    hintText: "Type your password".tr(),
                     prefixIcons: Icons.lock_outline,
                     suffixIcon: isVisible
                         ? Icons.visibility
@@ -121,7 +123,7 @@ class _SignInPageState extends State<SignInPage> {
                           );
                         },
                         child: Text(
-                          "Forgot Password?",
+                          "Forgot Password?".tr(),
                           style: TextStyle(color: Colors.blue),
                         ),
                       ),
@@ -133,7 +135,10 @@ class _SignInPageState extends State<SignInPage> {
                     height: 56,
                     child: ElevatedButton(
                       onPressed: () {
-                        if (globalKey.currentState!.validate()) {}
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(builder: (context) => MainPage()),
+                        );
                       },
                       child: Ink(
                         decoration: BoxDecoration(
@@ -145,7 +150,7 @@ class _SignInPageState extends State<SignInPage> {
                         child: Container(
                           alignment: .center,
                           child: Text(
-                            "Sign In",
+                            "Sign In".tr(),
                             style: GoogleFonts.ubuntu(
                               fontSize: 20,
                               fontWeight: .bold,
@@ -173,7 +178,7 @@ class _SignInPageState extends State<SignInPage> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Expanded(child: Divider(endIndent: 10, height: 2)),
-                      Text("or continue with"),
+                      Text("or continue with".tr(),style: GoogleFonts.ubuntu(color: Colors.grey),),
                       Expanded(child: Divider(indent: 10)),
                     ],
                   ),
@@ -213,11 +218,11 @@ class _SignInPageState extends State<SignInPage> {
                         ),
                         children: [
                           TextSpan(
-                            text: "Don't have an account?",
+                            text: "Don't have an account?".tr(),
                             style: GoogleFonts.ubuntu(color: Colors.grey),
                           ),
                           TextSpan(
-                            text: "Sign Up",
+                            text: "Sign Up".tr(),
                             style: TextStyle(color: Colors.orange),
                             recognizer: TapGestureRecognizer()
                               ..onTap = () {

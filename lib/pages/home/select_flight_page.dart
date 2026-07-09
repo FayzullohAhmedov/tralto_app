@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -84,7 +85,7 @@ class SelectFlightPage extends StatelessWidget {
         elevation: 0,
         leading: BackButton(color: Colors.black),
         title: Text(
-          'Select Flight',
+          'Select Flight'.tr(),
           style: GoogleFonts.ubuntu(
             color: AppTheme.titleText(context),
             fontWeight: FontWeight.bold,

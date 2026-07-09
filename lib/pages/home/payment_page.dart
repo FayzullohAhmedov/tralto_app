@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/components/payment_selector.dart';
@@ -86,7 +87,7 @@ class _PaymentPageState extends State<PaymentPage> {
         backgroundColor: AppTheme.scaffold(context),
         centerTitle: true,
         title: Text(
-          "Payment",
+          "Payment".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: .bold,
             color: AppTheme.titleText(context),
@@ -113,7 +114,7 @@ class _PaymentPageState extends State<PaymentPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "Payment Method",
+                  "Payment Method".tr(),
                   style: GoogleFonts.ubuntu(
                     fontWeight: .bold,
                     fontSize: 25,
@@ -135,7 +136,7 @@ class _PaymentPageState extends State<PaymentPage> {
                             crossAxisAlignment: .start,
                             children: [
                               Text(
-                                "Card Number",
+                                "Card Number".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontWeight: .bold,
                                   fontSize: 17,
@@ -170,7 +171,7 @@ class _PaymentPageState extends State<PaymentPage> {
                                       crossAxisAlignment: .start,
                                       children: [
                                         Text(
-                                          "Expires End",
+                                          "Expires End".tr(),
                                           style: GoogleFonts.ubuntu(
                                             color: AppTheme.titleText(context),
                                             fontSize: 17,
@@ -247,7 +248,7 @@ class _PaymentPageState extends State<PaymentPage> {
                                   ),
                                   SizedBox(width: 5),
                                   Text(
-                                    "Save as a primary card",
+                                    "Save as a primary card".tr(),
                                     style: GoogleFonts.ubuntu(
                                       color: Colors.grey,
                                       fontSize: 18,
@@ -281,7 +282,7 @@ class _PaymentPageState extends State<PaymentPage> {
                                     child: Container(
                                       alignment: .center,
                                       child: Text(
-                                        "Continue",
+                                        "Continue".tr(),
                                         style: GoogleFonts.ubuntu(
                                           fontSize: 20,
                                           fontWeight: .bold,
@@ -314,7 +315,7 @@ class _PaymentPageState extends State<PaymentPage> {
                     );
                   },
                   child: Text(
-                    "Add New Card",
+                    "Add New Card".tr(),
                     style: GoogleFonts.ubuntu(fontSize: 25, color: Colors.blue),
                   ),
                 ),
@@ -351,7 +352,7 @@ class _PaymentPageState extends State<PaymentPage> {
                   },
                 ),
                 Text(
-                  "Pay by Debit/ Credit Card",
+                  "Pay by Debit/ Credit Card".tr(),
                   style: GoogleFonts.ubuntu(
                     color: AppTheme.titleText(context),
                     fontSize: 18,
@@ -387,7 +388,7 @@ class _PaymentPageState extends State<PaymentPage> {
             ),
             SizedBox(height: 30),
             Text(
-              "Add Voucher",
+              "Add Voucher".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 20,
                 fontWeight: .bold,
@@ -406,7 +407,7 @@ class _PaymentPageState extends State<PaymentPage> {
                   Expanded(
                     child: TextField(
                       decoration: InputDecoration(
-                        hintText: "VOUCHER CODE",
+                        hintText: "VOUCHER CODE".tr(),
                         border: InputBorder.none,
                         contentPadding: EdgeInsets.symmetric(horizontal: 25),
                       ),
@@ -425,7 +426,7 @@ class _PaymentPageState extends State<PaymentPage> {
                         ),
                       ),
                       child: Text(
-                        "Apply",
+                        "Apply".tr(),
                         style: GoogleFonts.ubuntu(
                           fontWeight: .bold,
                           fontSize: 22,
@@ -460,7 +461,7 @@ class _PaymentPageState extends State<PaymentPage> {
                   child: Container(
                     alignment: .center,
                     child: Text(
-                      "Continue",
+                      "Continue".tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 20,
                         fontWeight: .bold,

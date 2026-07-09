@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -21,7 +22,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
         backgroundColor: AppTheme.scaffold(context),
         centerTitle: true,
         title: Text(
-          "Confirmation",
+          "Confirmation".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: .bold,
             color: AppTheme.titleText(context),
@@ -34,7 +35,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
           crossAxisAlignment: .start,
           children: [
             Text(
-              "Your Flight",
+              "Your Flight".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 24,
                 fontWeight: .bold,
@@ -46,13 +47,13 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "Date:",
+                  "Date :".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
                 TextButton(
                   onPressed: () {},
                   child: Text(
-                    "Edit",
+                    "Edit".tr(),
                     style: GoogleFonts.ubuntu(color: Colors.red, fontSize: 17),
                   ),
                 ),
@@ -72,13 +73,13 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "From:",
+                  "From :".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
                 TextButton(
                   onPressed: () {},
                   child: Text(
-                    "Edit",
+                    "Edit".tr(),
                     style: GoogleFonts.ubuntu(color: Colors.red, fontSize: 17),
                   ),
                 ),
@@ -98,13 +99,13 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "To:",
+                  "To :".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
                 TextButton(
                   onPressed: () {},
                   child: Text(
-                    "Edit",
+                    "Edit".tr(),
                     style: GoogleFonts.ubuntu(color: Colors.red, fontSize: 17),
                   ),
                 ),
@@ -112,7 +113,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
             ),
             SizedBox(height: 15),
             Text(
-              "Singapore",
+              "Singapore".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 25,
                 fontWeight: .bold,
@@ -124,13 +125,13 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "Flight:",
+                  "Flight :".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
                 TextButton(
                   onPressed: () {},
                   child: Text(
-                    "Edit",
+                    "Edit".tr(),
                     style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.red),
                   ),
                 ),
@@ -138,7 +139,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
             ),
             SizedBox(height: 15),
             Text(
-              "American Airlines",
+              "American Airlines".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 25,
                 fontWeight: .bold,
@@ -150,7 +151,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "Person:",
+                  "Person :".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
                 Row(
@@ -209,7 +210,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
             ),
             SizedBox(height: 15),
             Text(
-              "$count Persons",
+              "$count Persons".tr(),
               style: GoogleFonts.ubuntu(
                 fontWeight: .bold,
                 fontSize: 25,
@@ -222,7 +223,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
                 Icon(Icons.info, size: 17, color: Colors.grey),
                 SizedBox(width: 15),
                 Text(
-                  "Every person you add it will be \$160",
+                  "Every person you add it will be \$160".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
               ],
@@ -234,7 +235,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
               mainAxisAlignment: .spaceBetween,
               children: [
                 Text(
-                  "Total:",
+                  "Total :".tr(),
                   style: GoogleFonts.ubuntu(fontSize: 17, color: Colors.grey),
                 ),
                 Text(
@@ -268,7 +269,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
                   child: Container(
                     alignment: .center,
                     child: Text(
-                      "Continue",
+                      "Continue".tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 20,
                         fontWeight: .bold,

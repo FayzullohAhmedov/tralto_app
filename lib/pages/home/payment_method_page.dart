@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -21,7 +22,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
         backgroundColor: AppTheme.scaffold(context),
         centerTitle: true,
         title: Text(
-          "Payment",
+          "Payment".tr(),
           style: GoogleFonts.ubuntu(
             fontWeight: .bold,
             color: AppTheme.titleText(context),
@@ -34,7 +35,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
           crossAxisAlignment: .start,
           children: [
             Text(
-              "Payment Method",
+              "Payment Method".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 25,
                 fontWeight: .bold,
@@ -145,7 +146,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
             ),
             SizedBox(height: 35),
             Text(
-              "Voucher",
+              "Voucher".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 25,
                 fontWeight: .bold,
@@ -168,7 +169,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                       mainAxisAlignment: .spaceBetween,
                       children: [
                         Text(
-                          "APPLIED VOUCHER CODE",
+                          "APPLIED VOUCHER CODE".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 14,
                             color: Colors.grey,
@@ -184,7 +185,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                     Row(
                       children: [
                         Text(
-                          "Lindborcay",
+                          "Lindborcay".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 20,
                             fontWeight: .bold,
@@ -197,7 +198,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                           child: Padding(
                             padding: EdgeInsets.all(7),
                             child: Text(
-                              "25% off",
+                              "25% off".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.white),
                             ),
                           ),
@@ -240,7 +241,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                               ),
                               SizedBox(height: 30),
                               Text(
-                                "Congratulations!",
+                                "Congratulations!".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 25,
                                   fontWeight: .bold,
@@ -249,21 +250,21 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                               ),
                               SizedBox(height: 15),
                               Text(
-                                "Your tour has been booked! You will",
+                                "Your tour has been booked! You will".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 17,
                                   color: Colors.grey,
                                 ),
                               ),
                               Text(
-                                "get your tickets on your mail or",
+                                "get your tickets on your mail or".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 17,
                                   color: Colors.grey,
                                 ),
                               ),
                               Text(
-                                "chek your profile",
+                                "chek your profile".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 17,
                                   color: Colors.grey,
@@ -295,7 +296,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                                     child: Container(
                                       alignment: .center,
                                       child: Text(
-                                        "Go Back Home",
+                                        "Go Back Home".tr(),
                                         style: GoogleFonts.ubuntu(
                                           fontSize: 20,
                                           fontWeight: .bold,
@@ -335,7 +336,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                                     child: Container(
                                       alignment: .center,
                                       child: Text(
-                                        "View E-Receipt",
+                                        "View E-Receipt".tr(),
                                         style: GoogleFonts.ubuntu(
                                           fontSize: 20,
                                           fontWeight: .bold,
@@ -378,7 +379,7 @@ class _PaymentMethodPageState extends State<PaymentMethodPage> {
                   child: Container(
                     alignment: .center,
                     child: Text(
-                      "Confirm",
+                      "Confirm".tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 20,
                         fontWeight: .bold,

@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
@@ -47,7 +48,7 @@ class PlacesDetailsPage extends StatelessWidget {
                           children: [
                             Expanded(
                               child: Text(
-                                "Grand Canal in Venice",
+                                "Grand Canal in Venice".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 24,
                                   fontWeight: FontWeight.bold,
@@ -164,7 +165,7 @@ class PlacesDetailsPage extends StatelessWidget {
                         ),
                         SizedBox(height: 25),
                         Text(
-                          "About Grand Canal",
+                          "About Grand Canal".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 24,
                             fontWeight: FontWeight.bold,
@@ -172,11 +173,11 @@ class PlacesDetailsPage extends StatelessWidget {
                           ),
                         ),
                         SizedBox(height: 15),
-                        Text(
-                          "Venice is a city in north-eastern Italy and the capital "
-                          "of the Veneto region. It is built on a group of 118 small "
-                          "slands that are separated by canals and linked by "
-                          "over 400 bridges.",
+                        Text("""
+                          Venice is a city in north-eastern Italy and the capital 
+                          of the Veneto region. It is built on a group of 118 small 
+                          slands that are separated by canals and linked by 
+                          over 400 bridges.""".tr(),
                           style: GoogleFonts.ubuntu(
                             height: 1.7,
                             color: Colors.grey,
@@ -185,7 +186,7 @@ class PlacesDetailsPage extends StatelessWidget {
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "Image and Videos",
+                          "Image and Videos".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontWeight: FontWeight.bold,
@@ -284,14 +285,14 @@ class PlacesDetailsPage extends StatelessWidget {
                             ),
                             onPressed: () {},
                             child: Text(
-                              "See all 156 Photo",
+                              "See all 156 Photo".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.indigo),
                             ),
                           ),
                         ),
                         SizedBox(height: 35),
                         Text(
-                          "Chek in Map",
+                          "Chek in Map".tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 25,
                             fontWeight: .bold,
@@ -377,7 +378,7 @@ class PlacesDetailsPage extends StatelessWidget {
                               child: Container(
                                 alignment: .center,
                                 child: Text(
-                                  "Book Now",
+                                  "Book Now".tr(),
                                   style: GoogleFonts.ubuntu(
                                     fontSize: 20,
                                     fontWeight: .bold,
@@ -489,7 +490,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                 ),
                 Spacer(),
                 Text(
-                  "Flight Details",
+                  "Flight Details".tr(),
                   style: GoogleFonts.ubuntu(
                     color: AppTheme.titleText(context),
                     fontSize: 28,

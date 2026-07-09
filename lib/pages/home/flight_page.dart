@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -154,7 +155,7 @@ class _FlightPageState extends State<FlightPage> {
       backgroundColor: AppTheme.scaffold(context),
       elevation: 0,
       title: Text(
-        "Flights",
+        "Flights".tr(),
         style: GoogleFonts.ubuntu(
           fontWeight: .bold,
           color: AppTheme.titleText(context),
@@ -286,7 +287,7 @@ class _FlightsPanel extends StatelessWidget {
               children: [
                 Expanded(
                   child: Text(
-                    '${_flights.length} flights available New-York to Singapore',
+                    '${_flights.length} flights available New-York to Singapore'.tr(),
                     style: GoogleFonts.ubuntu(
                       color: AppTheme.titleText(context),
                       fontSize: 13,
@@ -303,14 +304,14 @@ class _FlightsPanel extends StatelessWidget {
                   child: Row(
                     children: [
                       Text(
-                        'Sort by: ',
+                        'Sort by :'.tr(),
                         style: GoogleFonts.ubuntu(
                           color: Colors.white,
                           fontSize: 12,
                         ),
                       ),
                       Text(
-                        'Price',
+                        'Price'.tr(),
                         style: GoogleFonts.ubuntu(
                           color: Colors.white,
                           fontSize: 12,
