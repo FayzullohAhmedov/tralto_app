@@ -170,33 +170,33 @@ class _FlightTabView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListView(
-      children: const [
+      children: [
         _FlightTicketCard(
           fromCode: 'NYC',
-          fromCity: 'New York',
+          fromCity: 'New York'.tr(),
           toCode: 'SIN',
-          toCity: 'Singapore',
+          toCity: 'Singapore'.tr(),
           duration: '06h 30m',
           departTime: '19:00',
           departDate: 'June 07, 2023',
           arriveTime: '01:30',
           arriveDate: 'June 08, 2023',
-          airline: 'American Airlines',
+          airline: 'American Airlines'.tr(),
           price: '\$160',
-          accentColor: Color(0xFFE53E3E),
+          accentColor: const Color(0xFFE53E3E),
         ),
-        SizedBox(height: 16),
+        const SizedBox(height: 16),
         _FlightTicketCard(
           fromCode: 'NYC',
-          fromCity: 'New York',
+          fromCity: 'New York'.tr(),
           toCode: 'SIN',
-          toCity: 'Singapore',
+          toCity: 'Singapore'.tr(),
           duration: '07h 00m',
           departTime: '19:00',
           departDate: 'June 07, 2023',
           arriveTime: '02:00',
-          arriveDate: 'June 08, 2023',
-          airline: 'Lufthansa Airlines',
+          arriveDate: 'June 08, 2023'.tr(),
+          airline: 'Lufthansa Airlines'.tr(),
           price: '\$150',
           accentColor: Color(0xFFF5A623),
         ),

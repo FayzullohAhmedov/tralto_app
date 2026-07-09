@@ -99,7 +99,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                         ),
                         SizedBox(height: 10),
                         Text(
-                          "East Evritania, Singapore",
+                          "East Evritania, Singapore".tr(),
                           style: GoogleFonts.ubuntu(
                             color: AppTheme.titleText(context),
                             fontSize: 14,
@@ -170,7 +170,7 @@ class _SearchFlightPageState extends State<SearchFlightPage> {
                               ),
                               SizedBox(height: 10),
                               Text(
-                                "15 June, 2023",
+                                "15 June, 2023".tr(),
                                 style: GoogleFonts.ubuntu(
                                   color: AppTheme.titleText(context),
                                   fontSize: 14,

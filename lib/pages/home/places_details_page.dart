@@ -76,7 +76,7 @@ class PlacesDetailsPage extends StatelessWidget {
                             Icon(Icons.location_on, color: Colors.orange),
                             SizedBox(width: 5),
                             Text(
-                              "Venecia, Véneto, Italia",
+                              "Venecia, Véneto, Italia".tr(),
                               style: GoogleFonts.ubuntu(color: Colors.grey),
                             ),
                             Spacer(),
@@ -173,11 +173,7 @@ class PlacesDetailsPage extends StatelessWidget {
                           ),
                         ),
                         SizedBox(height: 15),
-                        Text("""
-                          Venice is a city in north-eastern Italy and the capital 
-                          of the Veneto region. It is built on a group of 118 small 
-                          slands that are separated by canals and linked by 
-                          over 400 bridges.""".tr(),
+                        Text("Venice is a city in north-eastern Italy and the capital of the Veneto region. It is built on a group of 118 small slands that are separated by canals and linked by over 400 bridges.".tr(),
                           style: GoogleFonts.ubuntu(
                             height: 1.7,
                             color: Colors.grey,

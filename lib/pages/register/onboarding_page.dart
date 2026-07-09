@@ -43,7 +43,10 @@ class OnboardingPage extends StatelessWidget {
                 SizedBox(height: 20),
                 Text(
                   "Explore the new experience with Tralto".tr(),
-                  style: GoogleFonts.ubuntu(color: AppTheme.titleText(context), fontSize: 18),
+                  style: GoogleFonts.ubuntu(
+                    color: AppTheme.titleText(context),
+                    fontSize: 18,
+                  ),
                 ),
                 SizedBox(height: 40),
                 ElevatedButton.icon(
@@ -53,7 +56,7 @@ class OnboardingPage extends StatelessWidget {
                       MaterialPageRoute(builder: (context) => SignInPage()),
                     );
                   },
-                  label: Text("Continue With Email".tr(),),
+                  label: Text("Continue With Email".tr()),
                   icon: Icon(Icons.email),
                   style: ElevatedButton.styleFrom(
                     minimumSize: Size(double.infinity, 50),

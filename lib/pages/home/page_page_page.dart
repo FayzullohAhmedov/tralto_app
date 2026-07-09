@@ -102,7 +102,7 @@ class PagePagePage extends StatelessWidget {
                             TextButton(
                               onPressed: () {},
                               child: Text(
-                                "See all".tr(),
+                                "See All".tr(),
                                 style: GoogleFonts.ubuntu(
                                   fontSize: 20,
                                   color: Colors.blue,
@@ -233,11 +233,9 @@ class PagePagePage extends StatelessWidget {
                           ),
                         ),
                         SizedBox(height: 15),
-                        Text("""
-                          Venice is a city in north-eastern Italy and the capital 
-                          of the Veneto region. It is built on a group of 118 small 
-                          islands that are separated by canals and linked by 
-                          over 400 bridges.""".tr(),
+                        Text(
+                          "Venice is a city in north-eastern Italy and the capital of the Veneto region. It is built on a group of 118 small islands that are separated by canals and linked by over 400 bridges.".tr()
+                              .tr(),
                           style: GoogleFonts.ubuntu(
                             height: 1.7,
                             color: Colors.grey,

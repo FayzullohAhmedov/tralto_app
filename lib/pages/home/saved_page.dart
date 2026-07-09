@@ -15,19 +15,19 @@ class SavedPage extends StatefulWidget {
 class _SavedPageState extends State<SavedPage> {
   int _selectedTab = 0;
 
-  final List<String> _tabs = ['Packages', 'Flight', 'Places', 'Hotel'];
+  final List<String> _tabs = ['Packages'.tr(), 'Flight'.tr(), 'Places'.tr(), 'Hotel'.tr()];
 
   final List<Map<String, dynamic>> _items = [
     {
       'image': 'assets/cardimages/img2_1.png',
-      'title': 'Jammu Kashmir',
-      'subtitle': '2 days 3 night full package',
+      'title': 'Jammu Kashmir'.tr(),
+      'subtitle': '2 days 3 night full package'.tr(),
       'rating': 4.8,
     },
     {
       'image': 'assets/cardimages/img2_2.png',
-      'title': 'Rome, Italy',
-      'subtitle': '2 days 3 night full package',
+      'title': 'Rome, Italy'.tr(),
+      'subtitle': '2 days 3 night full package'.tr(),
       'rating': 4.7,
     },
   ];
@@ -35,20 +35,20 @@ class _SavedPageState extends State<SavedPage> {
   List<SecondCard> popularItems = [
     SecondCard(
       image: "assets/cardimages/img2_1.png",
-      title: 'The Blue House',
-      subtitle: '2 days 3 night full package',
+      title: 'The Blue House'.tr(),
+      subtitle: '2 days 3 night full package'.tr(),
       rating: 4.8,
     ),
     SecondCard(
       image: "assets/cardimages/img2_2.png",
-      title: 'Mountain Retreat',
-      subtitle: '3 days 4 night adventure',
+      title: 'Mountain Retreat'.tr(),
+      subtitle: '3 days 4 night adventure'.tr(),
       rating: 4.6,
     ),
     SecondCard(
       image: "assets/cardimages/img2_3.png",
-      title: 'Dubai',
-      subtitle: '5 days 6 night luxury stay',
+      title: 'Dubai'.tr(),
+      subtitle: '5 days 6 night luxury stay'.tr(),
       rating: 4.9,
     ),
   ];
@@ -160,7 +160,7 @@ class _SavedPageState extends State<SavedPage> {
               Expanded(
                 child: ListView.separated(
                   itemCount: _items.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 16),
+                  separatorBuilder: (_, _) => const SizedBox(height: 16),
                   itemBuilder: (context, index) {
                     final item = _items[index];
                     return ClipRRect(

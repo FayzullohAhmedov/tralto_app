@@ -218,9 +218,7 @@ class TravelDetailsPage extends StatelessWidget {
                                                           12,
                                                         ),
                                                   ),
-                                                  child: Icon(
-                                                    Icons.close,
-                                                  ),
+                                                  child: Icon(Icons.close),
                                                 ),
                                               ),
                                               Spacer(),
@@ -356,12 +354,9 @@ class TravelDetailsPage extends StatelessWidget {
                           ),
                         ),
                         SizedBox(height: 15),
-                        Text("""
-                          The Lind Boracay resort has its own train station and can be reached 
-                          from ether lau spezia or levantonipo.From la spezia, take the local train trendo 
-                          regionale in the direction of sestrin 
-                          levante and get off at the first stop. From levanto, take the regional train in 
-                          directionof la spezia centrale""".tr(),
+                        Text(
+                          "The Lind Boracay resort has its own train station and can be reached from ether lau spezia or levantonipo.From la spezia, take the local train trendo regionale in the direction of sestrin levante and get off at the first stop. From levanto, take the regional train in directionof la spezia centrale"
+                              .tr(),
                           style: GoogleFonts.ubuntu(
                             height: 1.7,
                             color: Colors.grey,

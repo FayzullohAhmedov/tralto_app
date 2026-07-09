@@ -61,7 +61,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
             ),
             SizedBox(height: 15),
             Text(
-              "07 June, 19 : 00 GST",
+              "07 June, 19 : 00 GST".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 25,
                 fontWeight: .bold,
@@ -87,7 +87,7 @@ class _ConfirmationPageState extends State<SelectConfirmationPage> {
             ),
             SizedBox(height: 15),
             Text(
-              "New York, UA",
+              "New York, UA".tr(),
               style: GoogleFonts.ubuntu(
                 fontSize: 25,
                 fontWeight: .bold,

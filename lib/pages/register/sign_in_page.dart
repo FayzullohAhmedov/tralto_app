@@ -178,7 +178,10 @@ class _SignInPageState extends State<SignInPage> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Expanded(child: Divider(endIndent: 10, height: 2)),
-                      Text("or continue with".tr(),style: GoogleFonts.ubuntu(color: Colors.grey),),
+                      Text(
+                        "or continue with".tr(),
+                        style: GoogleFonts.ubuntu(color: Colors.grey),
+                      ),
                       Expanded(child: Divider(indent: 10)),
                     ],
                   ),

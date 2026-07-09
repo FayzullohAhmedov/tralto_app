@@ -66,7 +66,8 @@ class _ResetPasswordPageState extends State<ResetPasswordPage> {
             ),
             SizedBox(height: 10),
             Text(
-              "Please enter your email address to request a password reset".tr(),
+              "Please enter your email address to request a password reset"
+                  .tr(),
               style: GoogleFonts.ubuntu(color: Colors.grey),
             ),
             SizedBox(height: 40),

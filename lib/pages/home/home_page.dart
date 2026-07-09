@@ -50,10 +50,10 @@ class _HomePageState extends State<HomePage> {
   }
 
   List<Map<String, String>> chips = [
-    {"image": "assets/images/img_3.png", "text": "Packages"},
-    {"image": "assets/images/img_4.png", "text": "Flight"},
-    {"image": "assets/images/img_5.png", "text": "Places"},
-    {"image": "assets/images/img_6.png", "text": "Hotel"},
+    {"image": "assets/images/img_3.png", "text": "Packages".tr()},
+    {"image": "assets/images/img_4.png", "text": "Flight".tr()},
+    {"image": "assets/images/img_5.png", "text": "Places".tr()},
+    {"image": "assets/images/img_6.png", "text": "Hotel".tr()},
   ];
 
   List<FirstCard> Cards = [
@@ -61,7 +61,7 @@ class _HomePageState extends State<HomePage> {
       name: 'Apanemo Resort',
       location: 'East Evritania',
       rating: 4.9,
-      price: '\$90/Night',
+      price: '\$90/Night'.tr(),
       image: "assets/cardimages/img.png",
       icon: Icons.account_balance_outlined,
     ),
@@ -69,7 +69,7 @@ class _HomePageState extends State<HomePage> {
       name: 'Laguna Resort',
       location: 'Santorini',
       rating: 4.7,
-      price: '\$110/Night',
+      price: '\$110/Night'.tr(),
       image: "assets/cardimages/img_1.png",
       icon: Icons.home_outlined,
     ),
@@ -77,7 +77,7 @@ class _HomePageState extends State<HomePage> {
       name: 'Ocean Breeze',
       location: 'Bali, Indonesia',
       rating: 4.8,
-      price: '\$75/Night',
+      price: '\$75/Night'.tr(),
       image: "assets/cardimages/img_2.png",
       icon: Icons.forest_outlined,
     ),
@@ -87,19 +87,19 @@ class _HomePageState extends State<HomePage> {
     SecondCard(
       image: "assets/cardimages/img2_1.png",
       title: 'The Blue House',
-      subtitle: '2 days 3 night full package',
+      subtitle: '2 days 3 night full package'.tr(),
       rating: 4.8,
     ),
     SecondCard(
       image: "assets/cardimages/img2_2.png",
       title: 'Mountain Retreat',
-      subtitle: '3 days 4 night adventure',
+      subtitle: '3 days 4 night adventure'.tr(),
       rating: 4.6,
     ),
     SecondCard(
       image: "assets/cardimages/img2_3.png",
       title: 'Dubai',
-      subtitle: '5 days 6 night luxury stay',
+      subtitle: '5 days 6 night luxury stay'.tr(),
       rating: 4.9,
     ),
   ];
@@ -107,34 +107,34 @@ class _HomePageState extends State<HomePage> {
   List<Listcard> ListPackages = [
     Listcard(
       name: 'Imperial Luxury Hotel',
-      location: 'Queensland',
-      price: '\$120/Night',
+      location: 'Queensland'.tr(),
+      price: '\$120/Night'.tr(),
       rating: 4.9,
-      reviews: '7.2K Reviews',
+      reviews: '7.2K Reviews'.tr(),
       image: "assets/cardimages/listimage/img.png",
     ),
     Listcard(
       name: 'Walkabout Beach Hotel',
-      location: 'New Zealand',
-      price: '\$100/Night',
+      location: 'New Zealand'.tr(),
+      price: '\$100/Night'.tr(),
       rating: 4.8,
-      reviews: '6.4K Reviews',
+      reviews: '6.4K Reviews'.tr(),
       image: "assets/cardimages/listimage/img_1.png",
     ),
     Listcard(
       name: 'Antlers Hilton Resort',
       location: 'Singapore',
-      price: '\$100/Night',
+      price: '\$100/Night'.tr(),
       rating: 4.6,
-      reviews: '3.9K Reviews',
+      reviews: '3.9K Reviews'.tr(),
       image: "assets/cardimages/listimage/img_2.png",
     ),
     Listcard(
-      name: 'Imperial Luxury Hotel',
-      location: 'Queensland',
-      price: '\$120/Night',
+      name: 'Imperial Luxury Hotel'.tr(),
+      location: 'Queensland'.tr(),
+      price: '\$120/Night'.tr(),
       rating: 4.9,
-      reviews: '7.2K Reviews',
+      reviews: '7.2K Reviews'.tr(),
       image: "assets/cardimages/listimage/img_3.png",
     ),
   ];
@@ -168,7 +168,7 @@ class _HomePageState extends State<HomePage> {
               children: [
                 Icon(Icons.location_on, color: Colors.red),
                 Text(
-                  "New York, USA",
+                  "New York, USA".tr(),
                   style: GoogleFonts.ubuntu(color: AppTheme.titleText(context)),
                 ),
               ],

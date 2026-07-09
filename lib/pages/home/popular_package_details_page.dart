@@ -93,7 +93,7 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                         children: [
                           Icon(Icons.location_on, color: Colors.red),
                           Text(
-                            "East Evritania Singapore",
+                            "East Evritania Singapore".tr(),
                             style: GoogleFonts.ubuntu(color: Colors.grey),
                           ),
                           Spacer(),
@@ -180,7 +180,10 @@ class _PopularPackageDetailsPageState extends State<PopularPackageDetailsPage> {
                           Expanded(
                             child: ElevatedButton(
                               onPressed: () {},
-                              child: Text("Check Availability".tr(),style: GoogleFonts.ubuntu(),),
+                              child: Text(
+                                "Check Availability".tr(),
+                                style: GoogleFonts.ubuntu(),
+                              ),
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: Colors.blue,
                                 foregroundColor: Colors.white,
