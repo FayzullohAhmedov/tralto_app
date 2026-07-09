@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -29,7 +30,11 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                     shape: BoxShape.circle,
                     border: Border.all(color: AppTheme.titleText(context)),
                   ),
-                  child: Icon(Icons.close, size: 18, color: AppTheme.titleText(context)),
+                  child: Icon(
+                    Icons.close,
+                    size: 18,
+                    color: AppTheme.titleText(context),
+                  ),
                 ),
               ),
               Expanded(
@@ -37,7 +42,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
                   child: Padding(
                     padding: EdgeInsets.only(right: 36),
                     child: Text(
-                      'Flight Details',
+                      'Flight Details'.tr(),
                       style: GoogleFonts.ubuntu(
                         fontSize: 18,
                         fontWeight: FontWeight.w700,
@@ -86,7 +91,7 @@ class FlightDetailsBottomSheet extends StatelessWidget {
             airlineIconBg: Color(0xFFFFF3D6),
             airlineIconColor: Color(0xFFF5A623),
           ),
-          SizedBox(height: 16,),
+          SizedBox(height: 16),
           const _FlightTicketCard(
             fromCode: 'NYC',
             fromCity: 'New York',
@@ -190,7 +195,7 @@ class _FlightTicketCard extends StatelessWidget {
                         fontSize: 14,
                       ),
                     ),
-                     SizedBox(width: 4),
+                    SizedBox(width: 4),
                     Container(
                       width: 6,
                       height: 6,
@@ -204,17 +209,25 @@ class _FlightTicketCard extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(horizontal: 6),
                         child: CustomPaint(
                           size: const Size(double.infinity, 1),
-                          painter: _DashedLinePainter(color: Colors.grey.shade300),
+                          painter: _DashedLinePainter(
+                            color: Colors.grey.shade300,
+                          ),
                         ),
                       ),
                     ),
-                    const Icon(Icons.flight, size: 16, color: Color(0xFF3B82F6)),
+                    const Icon(
+                      Icons.flight,
+                      size: 16,
+                      color: Color(0xFF3B82F6),
+                    ),
                     Expanded(
                       child: Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 6),
                         child: CustomPaint(
                           size: const Size(double.infinity, 1),
-                          painter: _DashedLinePainter(color: Colors.grey.shade300),
+                          painter: _DashedLinePainter(
+                            color: Colors.grey.shade300,
+                          ),
                         ),
                       ),
                     ),
@@ -241,10 +254,27 @@ class _FlightTicketCard extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Text(fromCity, style: TextStyle(color: Colors.grey.shade500, fontSize: 12)),
-                    Text(duration,
-                        style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 13)),
-                    Text(toCity, style: TextStyle(color: Colors.grey.shade500, fontSize: 12)),
+                    Text(
+                      fromCity,
+                      style: TextStyle(
+                        color: Colors.grey.shade500,
+                        fontSize: 12,
+                      ),
+                    ),
+                    Text(
+                      duration,
+                      style: const TextStyle(
+                        fontWeight: FontWeight.w600,
+                        fontSize: 13,
+                      ),
+                    ),
+                    Text(
+                      toCity,
+                      style: TextStyle(
+                        color: Colors.grey.shade500,
+                        fontSize: 12,
+                      ),
+                    ),
                   ],
                 ),
                 const SizedBox(height: 14),
@@ -254,21 +284,41 @@ class _FlightTicketCard extends StatelessWidget {
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(departTime,
-                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+                        Text(
+                          departTime,
+                          style: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
                         const SizedBox(height: 2),
-                        Text(departDate,
-                            style: TextStyle(fontSize: 12, color: Colors.grey.shade500)),
+                        Text(
+                          departDate,
+                          style: TextStyle(
+                            fontSize: 12,
+                            color: Colors.grey.shade500,
+                          ),
+                        ),
                       ],
                     ),
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
-                        Text(arriveTime,
-                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
+                        Text(
+                          arriveTime,
+                          style: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
                         const SizedBox(height: 2),
-                        Text(arriveDate,
-                            style: TextStyle(fontSize: 12, color: Colors.grey.shade500)),
+                        Text(
+                          arriveDate,
+                          style: TextStyle(
+                            fontSize: 12,
+                            color: Colors.grey.shade500,
+                          ),
+                        ),
                       ],
                     ),
                   ],
@@ -287,7 +337,9 @@ class _FlightTicketCard extends StatelessWidget {
             decoration: BoxDecoration(
               color: AppTheme.container(context),
               border: Border.all(color: accentColor.withOpacity(0.4)),
-              borderRadius: const BorderRadius.vertical(bottom: Radius.circular(16)),
+              borderRadius: const BorderRadius.vertical(
+                bottom: Radius.circular(16),
+              ),
             ),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             child: Row(
@@ -305,12 +357,18 @@ class _FlightTicketCard extends StatelessWidget {
                 Expanded(
                   child: Text(
                     airline,
-                    style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 14),
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w600,
+                      fontSize: 14,
+                    ),
                   ),
                 ),
                 Text(
                   price,
-                  style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    fontSize: 16,
+                  ),
                 ),
               ],
             ),
@@ -327,11 +385,16 @@ class _TicketNotchClipper extends CustomClipper<Path> {
     const double notchRadius = 8;
     final path = Path()..addRect(Rect.fromLTWH(0, 0, size.width, size.height));
     final leftNotch = Path()
-      ..addOval(Rect.fromCircle(
-          center: Offset(0, size.height), radius: notchRadius));
+      ..addOval(
+        Rect.fromCircle(center: Offset(0, size.height), radius: notchRadius),
+      );
     final rightNotch = Path()
-      ..addOval(Rect.fromCircle(
-          center: Offset(size.width, size.height), radius: notchRadius));
+      ..addOval(
+        Rect.fromCircle(
+          center: Offset(size.width, size.height),
+          radius: notchRadius,
+        ),
+      );
     return Path.combine(
       PathOperation.difference,
       Path.combine(PathOperation.difference, path, leftNotch),
@@ -349,10 +412,13 @@ class _TicketBottomNotchClipper extends CustomClipper<Path> {
     const double notchRadius = 8;
     final path = Path()..addRect(Rect.fromLTWH(0, 0, size.width, size.height));
     final leftNotch = Path()
-      ..addOval(Rect.fromCircle(center: const Offset(0, 0), radius: notchRadius));
+      ..addOval(
+        Rect.fromCircle(center: const Offset(0, 0), radius: notchRadius),
+      );
     final rightNotch = Path()
       ..addOval(
-          Rect.fromCircle(center: Offset(size.width, 0), radius: notchRadius));
+        Rect.fromCircle(center: Offset(size.width, 0), radius: notchRadius),
+      );
     return Path.combine(
       PathOperation.difference,
       Path.combine(PathOperation.difference, path, leftNotch),
@@ -366,6 +432,7 @@ class _TicketBottomNotchClipper extends CustomClipper<Path> {
 
 class _DashedLinePainter extends CustomPainter {
   final Color color;
+
   const _DashedLinePainter({required this.color});
 
   @override

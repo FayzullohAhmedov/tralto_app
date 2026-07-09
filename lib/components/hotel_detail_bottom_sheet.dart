@@ -1,3 +1,4 @@
+import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:travel_app/models/app_theme.dart';
@@ -6,7 +7,8 @@ class HotelDetailsBottomSheet extends StatefulWidget {
   const HotelDetailsBottomSheet({super.key});
 
   @override
-  State<HotelDetailsBottomSheet> createState() => _HotelDetailsBottomSheetState();
+  State<HotelDetailsBottomSheet> createState() =>
+      _HotelDetailsBottomSheetState();
 }
 
 class _HotelDetailsBottomSheetState extends State<HotelDetailsBottomSheet> {
@@ -44,8 +46,8 @@ class _HotelDetailsBottomSheetState extends State<HotelDetailsBottomSheet> {
       expand: false,
       builder: (context, scrollController) {
         return Container(
-          padding:  EdgeInsets.fromLTRB(20, 16, 20, 20),
-          decoration:  BoxDecoration(
+          padding: EdgeInsets.fromLTRB(20, 16, 20, 20),
+          decoration: BoxDecoration(
             color: AppTheme.scaffold(context),
             borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
           ),
@@ -64,7 +66,11 @@ class _HotelDetailsBottomSheetState extends State<HotelDetailsBottomSheet> {
                         shape: BoxShape.circle,
                         border: Border.all(color: AppTheme.titleText(context)),
                       ),
-                      child: Icon(Icons.close, size: 18, color: AppTheme.titleText(context)),
+                      child: Icon(
+                        Icons.close,
+                        size: 18,
+                        color: AppTheme.titleText(context),
+                      ),
                     ),
                   ),
                   Expanded(
@@ -72,7 +78,7 @@ class _HotelDetailsBottomSheetState extends State<HotelDetailsBottomSheet> {
                       child: Padding(
                         padding: EdgeInsets.only(right: 36),
                         child: Text(
-                          'Hotel Details',
+                          'Hotel Details'.tr(),
                           style: GoogleFonts.ubuntu(
                             fontSize: 18,
                             fontWeight: FontWeight.w700,
@@ -199,7 +205,10 @@ class _HotelCard extends StatelessWidget {
                 top: 10,
                 left: 10,
                 child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(20),
@@ -207,7 +216,11 @@ class _HotelCard extends StatelessWidget {
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      const Icon(Icons.star, size: 13, color: Color(0xFFFFC107)),
+                      const Icon(
+                        Icons.star,
+                        size: 13,
+                        color: Color(0xFFFFC107),
+                      ),
                       const SizedBox(width: 3),
                       Text(
                         data.rating,
@@ -270,7 +283,7 @@ class _HotelCard extends StatelessWidget {
                             ),
                           ),
                           TextSpan(
-                            text: '/per day',
+                            text: '/per day'.tr(),
                             style: TextStyle(
                               fontSize: 12,
                               color: Colors.white.withOpacity(0.85),
